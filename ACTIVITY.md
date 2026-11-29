@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-11-29
 
+- 🥽 **Ashes 2063:** both Vulture Thugs are now cube models in mixed cube sizes, moving with motion-captured poses made by Meshy and stepped like stop-motion, worn in the headset: "overall this look super cool with them 3d enemies" (Tefa). The revolver one has its own look (ginger hair, goggles, brown boots).
 - 🥽 **Ashes 2063:** the first enemy in the cube look, the Vulture Thug, walks, aims and fires in the game, and a shotgun kill throws his body against the wall (flat screen, three runs). It came in from the test PC as a pull request, the way an outside contributor's work would. [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/enemies/README.md)
 
 ## 2026-11-28
