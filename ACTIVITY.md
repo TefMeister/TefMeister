@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-11-30
+
+- 🥽 **Visceral — RE8 (Village):** at the start of the slide down the hill in the prologue the view no longer throws you into Ethan's back: worn in the headset, "gone and clean" (Tefa). Two faults it showed up, Rose sinking into the crib and Ethan standing a little above the ground after the slide, are fixed and waiting to be worn (build 195).
+
 ## 2026-11-29
 
 - 🥽 **Ashes 2063:** both Vulture Thugs are now cube models in mixed cube sizes, moving with motion-captured poses made by Meshy and stepped like stop-motion, worn in the headset: "overall this look super cool with them 3d enemies" (Tefa). The revolver one has its own look (ginger hair, goggles, brown boots).
