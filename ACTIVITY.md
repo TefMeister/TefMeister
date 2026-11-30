@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-11-30
 
+- 🥽 **The Darkness:** holsters: the right grip at the right hip takes the pistol out and, at the same spot, puts it away, through the game's own equip; the left hand docks on the pistol's slide (a full pull counts as a rack) and in its magazine well. Checked on the pretend headset; waiting to be worn (port b052).
 - 🥽 **Visceral — RE8 (Village):** at the start of the slide down the hill in the prologue the view no longer throws you into Ethan's back: worn in the headset, "gone and clean" (Tefa). Two faults it showed up, Rose sinking into the crib and Ethan standing a little above the ground after the slide, are fixed and waiting to be worn (build 195).
 
 ## 2026-11-29
