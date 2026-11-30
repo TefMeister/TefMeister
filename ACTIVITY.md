@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-01
+
+- 🥽 **The Darkness:** the HUD (ammo, captions, objectives) is now a small panel in the middle that stays put in the room and hops after your head only when you turn past 30 degrees, with no lag. Checked on the pretend headset; waiting to be worn (port b060).
+
 ## 2026-11-30
 
 - 🥽 **The Darkness:** reloading the pistol by hand: the gun stops on its last round, the left hand takes a magazine from the left hip, pushes it into the gun and pulls the slide; and holsters: the right grip at the right hip takes the pistol out and puts it away. Checked on the pretend headset; waiting to be worn (port b054).
