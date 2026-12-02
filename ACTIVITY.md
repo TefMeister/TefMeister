@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-03
+
+- 🥽 **Resident Evil Village:** the LEMI pistol's two-magazine reload by hand was worn for the first time: "yes good start" (Tefa, build 204), after robot hands had run it on the pretend headset. The wear showed the spare magazine leaving the docked hand, the first village door staying shut and the hands still passing through each other; build 205 is built from it.
+
 ## 2026-12-02
 
 - 🥽 **The Darkness:** the Darkness heads now bend away from Jackie's hands: the push onto the heads' bones shows on the picture, at no frame cost (port b068, pretend headset, not yet worn).
