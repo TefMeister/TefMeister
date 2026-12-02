@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-02
+
+- 🥽 **Resident Evil Village:** three pieces built in one go and installed (build 203): the LEMI pistol reloaded by hand with two magazines (a spare from the pouch, B to release, the spare goes in as the old one comes out), hands that stop at each other and at the other forearm (the sums checked against a recording of real hands crossing), and half-open doors that open by themselves when you step up to them. Waiting to be worn.
+
 ## 2026-12-01
 
 - 🥽 **The Darkness:** the HUD (ammo, captions, objectives) is now a small panel in the middle that stays put in the room and hops after your head only when you turn past 30 degrees, with no lag. Checked on the pretend headset; waiting to be worn (port b060).
