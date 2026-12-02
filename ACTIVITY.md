@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-02
 
+- 🧰 **Lanes 0.127.0 released:** a quiet live checker now runs beside every game session and says at once when an error box is on screen, the game stops answering, or its logs are not being kept; the monthly full scan lists the PC's updates itself, never offers an update known to break, and checks research sources in seconds instead of minutes.
 - 🧰 **Lanes 0.126.0 released:** fourteen reports and three pull requests from the Workshop PC fixed in one go: a recording can no longer outlive its game and fill the drive, Keeper windows open by themselves again on one PC, Steam's hidden "already playing on another computer" question is now said in plain words, and apps installed from their own pages count as up to date.
 - ☢️ **Fallout 4 decompilation:** five more functions matched and verified (2,383 in all), all from one family other contributors had given up on 15 to 26 times each; the trick was how the game walks its list of equipped items.
 - 🥽 **The Darkness:** Jackie's hands now bump into his own head and chest, into each other and into the gun in the other hand, instead of passing through. Checked on the pretend headset with the hand reload unchanged; installed, waiting to be worn (port b067).
