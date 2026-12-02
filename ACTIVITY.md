@@ -8,6 +8,8 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-02
 
+- 🧰 **Lanes 0.126.0 released:** fourteen reports and three pull requests from the Workshop PC fixed in one go: a recording can no longer outlive its game and fill the drive, Keeper windows open by themselves again on one PC, Steam's hidden "already playing on another computer" question is now said in plain words, and apps installed from their own pages count as up to date.
+- ☢️ **Fallout 4 decompilation:** five more functions matched and verified (2,383 in all), all from one family other contributors had given up on 15 to 26 times each; the trick was how the game walks its list of equipped items.
 - 🥽 **The Darkness:** found by reading the game's files: its pistol model is made of separate parts (frame, slide, hammer, magazine), and where the game places them each frame. So a slide that moves when racked and a magazine in the hand need no new models; the first build using it is compiled, its first run still to come.
 - 🥽 **Resident Evil Village:** three pieces built in one go and installed (build 203): the LEMI pistol reloaded by hand with two magazines (a spare from the pouch, B to release, the spare goes in as the old one comes out), hands that stop at each other and at the other forearm (the sums checked against a recording of real hands crossing), and half-open doors that open by themselves when you step up to them. Waiting to be worn.
 
