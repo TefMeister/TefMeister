@@ -12,20 +12,30 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-01
 
+- 🥽 **Resident Evil Village:** the left hand now takes hold of the LEMI pistol by its own grip zones, set from the Grip Zones window and measured from the real hand: worn in the headset and working (build 201).
+- 🥽 **Ashes 2063:** the first cube props are in the game, 21 of them (a .45 ammo box from Tefa's Meshy model and 20 free Poly Haven models, every author credited), and a third cube enemy, the red shotgun thug holding his pump shotgun. Seen on the flat screen.
+- 🥽 **The Darkness:** a weapon wheel and a power wheel: hold, point at a slice, let go. Run on the pretend headset; waiting to be worn (port b062).
 - 🥽 **The Darkness:** the HUD (ammo, captions, objectives) is now a small panel in the middle that stays put in the room and hops after your head only when you turn past 30 degrees, with no lag. Checked on the pretend headset; waiting to be worn (port b060).
 
 ## 2026-11-30
 
+- 🧰 **Grip Zones:** now works with a second game, our VR port of The Darkness: the window follows whichever game is running and shows only the zones that game names; the spot where the left hand docks on the pistol can be moved from it.
 - 🥽 **The Darkness:** reloading the pistol by hand: the gun stops on its last round, the left hand takes a magazine from the left hip, pushes it into the gun and pulls the slide; and holsters: the right grip at the right hip takes the pistol out and puts it away. Checked on the pretend headset; waiting to be worn (port b054).
 - 🥽 **Visceral — RE8 (Village):** at the start of the slide down the hill in the prologue the view no longer throws you into Ethan's back: worn in the headset, "gone and clean" (Tefa). Two faults it showed up, Rose sinking into the crib and Ethan standing a little above the ground after the slide, are fixed and waiting to be worn (build 195).
 
 ## 2026-11-29
 
+- 🥽 **Resident Evil Village:** the weapon wobble is gone, worn in the headset: the cause was our own "still stomach" (holding the belly still), now off by default.
+- 🥽 **Ashes 2063:** every gun of all three episodes now has a cube model made from Tefa's Meshy models; Episode 1's were worn in the headset and their sizes settled on Tefa's word.
+- 🥽 **Hard Reset:** where the VR frames go was measured: the game drawing everything twice for the two eyes is the wall, not the graphics card; a different drawing layer and a memory flag gave 68 frames a second against 61.
+- 🧰 **MCP Game Bridge:** adapter cards for five more games (Hard Reset Redux, Mad Max, Unreal Gold, Interstate '76 and its Nitro Pack) came in from the test PC as a patch.
 - 🥽 **Ashes 2063:** both Vulture Thugs are now cube models in mixed cube sizes, moving with motion-captured poses made by Meshy and stepped like stop-motion, worn in the headset: "overall this look super cool with them 3d enemies" (Tefa). The revolver one has its own look (ginger hair, goggles, brown boots).
 - 🥽 **Ashes 2063:** the first enemy in the cube look, the Vulture Thug, walks, aims and fires in the game, and a shotgun kill throws his body against the wall (flat screen, three runs). It came in from the test PC as a pull request, the way an outside contributor's work would. [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/enemies/README.md)
 
 ## 2026-11-28
 
+- 🥽 **The Darkness:** the eye lag is gone, worn in the headset with movement intact: both eyes are now drawn from one game step (port b039).
+- 🥽 **Hard Reset:** our own rifle and shotgun, made from Tefa's Meshy models, are in the game, each replacing the whole morphing gun in its mode (pretend headset, then a first look in the real one).
 - 🔧 **Lanes 0.125.2:** the full scan can come round once a month instead of weekly, and each test session now reads its own game's run logs right after it, so a month of logs never piles up. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.125.2)
 - 🥽 **The Darkness:** the frame rate is back up, worn in the headset (two test builds had shipped the slow way of drawing), and the cause of the eyes disagreeing is proven by wearing it both ways: the two eyes showed two different game moments.
 
