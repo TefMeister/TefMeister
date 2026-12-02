@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-02
 
+- 🥽 **The Darkness:** found by reading the game's files: its pistol model is made of separate parts (frame, slide, hammer, magazine), and where the game places them each frame. So a slide that moves when racked and a magazine in the hand need no new models; the first build using it is compiled, its first run still to come.
 - 🥽 **Resident Evil Village:** three pieces built in one go and installed (build 203): the LEMI pistol reloaded by hand with two magazines (a spare from the pouch, B to release, the spare goes in as the old one comes out), hands that stop at each other and at the other forearm (the sums checked against a recording of real hands crossing), and half-open doors that open by themselves when you step up to them. Waiting to be worn.
 
 ## 2026-12-01
