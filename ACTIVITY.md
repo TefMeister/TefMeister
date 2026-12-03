@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-04
+
+- 🥽 **Silent Hill 2:** the frame warp is parked: the game now aims for 72 frames a second by its settings, with the bounce light off indoors (Tefa in the headset: "looked really atmospheric and good") and a dimmer flashlight without shadows (build 52, not yet worn).
+
 ## 2026-12-03
 
 - 🥽 **Silent Hill 2:** the hand that sometimes turns dark is traced to the arm jumping for a single frame (build 51, pretend headset), and James's sleeve can now give way to the hand (build 50, off by default, not yet worn).
