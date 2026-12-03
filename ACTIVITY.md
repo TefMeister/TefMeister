@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-03
 
+- 🥽 **Silent Hill 2:** a test rig puts a walking enemy into the fog on the pretend headset and scores the frame warp's made-up pictures, so the warp can be tuned without anyone in the headset.
 - 🥽 **Prototype:** Alex's own arms now follow the two controllers in first person: move a controller and his hand goes there, the other arm stays put; checked with the pretend headset and pretend hands, not yet worn.
 - 🥽 **Hard Reset:** Tefa's two gloves are in the game with fingers that close and open with the controller's grip and trigger (seen on the pretend headset, Claude driving); the menu aiming fault of 24 Nov did not come back when measured.
 - 🥽 **Prototype:** first person works in the game: the view now sits at Alex's eyes and turns with the (pretend) headset, found by reading Alex's position straight out of the running game through our new live connector. Checked on the pretend headset, not yet worn.
