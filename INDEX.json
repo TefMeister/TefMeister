@@ -465,7 +465,7 @@
       "developer": "Radical Entertainment",
       "engine": "Titanium",
       "renderer": "Direct3D 9",
-      "stage": "Head pose works every frame from the number pad (2026-09-30); 2026-10-12: the headset (OpenXR) feeds it, tested outside the game against the simulator, not yet in the game."
+      "stage": "2026-12-03: first person works in the game (the eye at Alex + eye height, read live from his game object), the headset turns it (pretend headset); the live connector (MCP Game Bridge) is built in. Next: hands that follow the controllers."
     },
     {
       "repo": "tomb-raider-2013-vr",

@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-03
 
+- 🥽 **Prototype:** first person works in the game: the view now sits at Alex's eyes and turns with the (pretend) headset, found by reading Alex's position straight out of the running game through our new live connector. Checked on the pretend headset, not yet worn.
 - 🥽 **The Darkness:** the first long guns in Jackie's hands: the game's own pickup hands him the shotguns and rifles, and aiming with both hands works on them; B now ejects the pistol's magazine to the floor or into the left palm. Checked on the pretend headset (port b075), not yet worn.
 - 🥽 **The Darkness:** long guns can now be aimed with both hands, the left hand's grip sliding along the front of the gun, and the Darkness heads shy away harder from your hands; both built, their first run still to come (ports b069, b070).
 - 🥽 **Resident Evil Village:** the LEMI pistol's two-magazine reload by hand was worn for the first time: "yes good start" (Tefa, build 204), after robot hands had run it on the pretend headset. The wear showed the spare magazine leaving the docked hand, the first village door staying shut and the hands still passing through each other; build 205 is built from it.
