@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-03
 
+- 🥽 **Silent Hill 2:** the hand that sometimes turns dark is traced to the arm jumping for a single frame (build 51, pretend headset), and James's sleeve can now give way to the hand (build 50, off by default, not yet worn).
 - 🥽 **Silent Hill 2:** the frame warp can take our own picture of what is moving (builds 48 and 49, off by default); on the pretend headset it takes away a half to two thirds of the flicker around a walking enemy.
 - 🥽 **Silent Hill 2:** a test rig puts a walking enemy into the fog on the pretend headset and scores the frame warp's made-up pictures, so the warp can be tuned without anyone in the headset.
 - 🥽 **Prototype:** Alex's own arms now follow the two controllers in first person: move a controller and his hand goes there, the other arm stays put; checked with the pretend headset and pretend hands, not yet worn.
