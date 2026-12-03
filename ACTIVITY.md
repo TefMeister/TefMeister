@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-03
 
+- 🥽 **The Darkness:** long guns can now be aimed with both hands, the left hand's grip sliding along the front of the gun, and the Darkness heads shy away harder from your hands; both built, their first run still to come (ports b069, b070).
 - 🥽 **Resident Evil Village:** the LEMI pistol's two-magazine reload by hand was worn for the first time: "yes good start" (Tefa, build 204), after robot hands had run it on the pretend headset. The wear showed the spare magazine leaving the docked hand, the first village door staying shut and the hands still passing through each other; build 205 is built from it.
 
 ## 2026-12-02
