@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-04
 
+- 🥽 **Silent Hill 2:** with the frame warp parked, the pass that smooths the fog's contour lines had stopped running; it now runs without the warp (build 53, proven on the pretend headset at next to no cost), and the fog itself is measured at about a quarter of the street's frame time.
 - 🥽 **Silent Hill 2:** the frame warp is parked: the game now aims for 72 frames a second by its settings, with the bounce light off indoors (Tefa in the headset: "looked really atmospheric and good") and a dimmer flashlight without shadows (build 52, not yet worn).
 
 ## 2026-12-03
