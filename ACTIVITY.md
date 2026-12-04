@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-04
 
+- 🥽 **Silent Hill 2:** the real cause of the buttons changing between menus and play is found and fixed (the mod lost sight of the pause menu after the first pause), the flashlight can be taken in the left hand, the menu button taps for the inventory and holds for pause, and the game's own ammo read-out sits on the right side of the gun (builds 55 and 56, proven on the pretend headset, not yet worn).
 - 🥽 **Silent Hill 2:** the controller buttons now do the same thing in the menus and in play, with the melee weapon at the right of the back and the medicine at the left hip (build 54, not yet worn).
 - 🥽 **Silent Hill 2:** with the frame warp parked, the pass that smooths the fog's contour lines had stopped running; it now runs without the warp (build 53, proven on the pretend headset at next to no cost), and the fog itself is measured at about a quarter of the street's frame time.
 - 🥽 **Silent Hill 2:** the frame warp is parked: the game now aims for 72 frames a second by its settings, with the bounce light off indoors (Tefa in the headset: "looked really atmospheric and good") and a dimmer flashlight without shadows (build 52, not yet worn).
