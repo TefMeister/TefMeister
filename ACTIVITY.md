@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-05
+
+- 🥽 **Silent Hill 2:** the double picture that showed when turning the head is cured: Tefa tried the fixes one by one in the headset, and UEVR's own stereo fix took it away; the flashlight now sits right in the hand with its beam lined up and without the dark spot in the middle (build 58, not yet worn).
+
 ## 2026-12-04
 
 - 🥽 **Silent Hill 2:** the see-through second picture Tefa sees while looking around is pinned down as the known DLSS ghost (real headset only, older than our mod, worse at higher settings), not the menu screen suspected first; the puddle that shows each eye a different reflection is the game's own way of drawing reflections without ray tracing (build 57 adds a recorder to the log).
