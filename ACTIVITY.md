@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-05
 
+- 🥽 **Village:** the first piece of Enhanced VR Presence works on the pretend headset: a camera that flies round the hands and the gun on the monitor while they stay exactly where they are, and the pistol's magazine insert stepped frame by frame on a slider from a desktop window (build 206).
 - 🥽 **Prototype:** the game now plays in a real headset (Quest 3 through Virtual Desktop): Tefa looked around and played; the first headset build is out as [0.1.0](https://github.com/TefMeister/prototype-vr/releases/tag/v0.1.0).
 - 🥽 **Mad Max:** the Quest controllers now work as the game's own pad, in the same layout as The Darkness (build 8, seen on the pretend headset).
 - 🥽 **Prototype:** the game's picture now reaches the headset (pretend headset, one picture for both eyes so far, only the head tilts); one freeze on loading is still to solve (build 11).
