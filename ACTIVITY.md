@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-06
+
+- 🥽 **Village:** Tefa tried the Enhanced VR Presence window at the monitor: stepping the pistol's magazine insert frame by frame and flying the camera round the gun work, and the plan for its next step is written.
+
 ## 2026-12-05
 
 - 🥽 **Village:** the first piece of Enhanced VR Presence works on the pretend headset: a camera that flies round the hands and the gun on the monitor while they stay exactly where they are, and the pistol's magazine insert stepped frame by frame on a slider from a desktop window (build 206).
