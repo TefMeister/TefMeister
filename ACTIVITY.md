@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-05
 
+- 🥽 **Mad Max:** worn in a real headset for the first time: the game in 3D in a Quest 3 with head tracking, first person on foot and hands that follow the controllers, at a steady frame rate; graphical glitches everywhere still, and no first person in a car yet.
 - 🥽 **Silent Hill 2:** 72 frames a second in the foggy town street, worn: the headset app's Medium picture plus the fog drawn in fewer depth layers, the look kept (build 61).
 - 🧰 **0ut-0f-f0cus:** the stand-in game pad now tells a game it is plugged in from the very start; Prototype asked first, heard "not connected" and never read the pad (fixed and self-tested, passed on to the MCP Game Bridge and Prototype's copy).
 - 🥽 **Mad Max:** first person on foot works in the game on the pretend headset: the eye at Max's head, his own body hidden, and our own controller hands held palms-in (build 6, not yet worn).
