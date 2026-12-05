@@ -465,7 +465,7 @@
       "developer": "Radical Entertainment",
       "engine": "Titanium",
       "renderer": "Direct3D 9",
-      "stage": "2026-12-03: first person works in the game (the eye at Alex + eye height, read live from his game object), the headset turns it (pretend headset); the live connector (MCP Game Bridge) is built in. 2026-12-03 later: Alex's arms follow the controllers (two-bone IK in the skin hook, pretend hands). 2026-12-05: the wrist turns with the controller (build 8); builds 9-10: real first person, the eye at Alex's eyes (it was a metre above his head), his head hidden, the wrist turn seen live (pretend headset, unworn). 2026-12-05 evening b011: the game's picture reaches the headset (simulator, one picture for both eyes, only the head tilts); froze once on loading."
+      "stage": "2026-12-03: first person works in the game (the eye at Alex + eye height, read live from his game object), the headset turns it (pretend headset); the live connector (MCP Game Bridge) is built in. 2026-12-03 later: Alex's arms follow the controllers (two-bone IK in the skin hook, pretend hands). 2026-12-05: the wrist turns with the controller (build 8); builds 9-10: real first person, the eye at Alex's eyes (it was a metre above his head), his head hidden, the wrist turn seen live (pretend headset, unworn). 2026-12-05 evening b011: the game's picture reaches the headset (simulator, one picture for both eyes, only the head tilts); froze once on loading. 2026-12-05 night: in a real headset (Quest 3 via Virtual Desktop), Tefa looked around and played; first headset build published as v0.1.0 (b015); b016 fixes the eye sitting 1.06 m too high (unworn)."
     },
     {
       "repo": "tomb-raider-2013-vr",

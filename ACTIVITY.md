@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-05
 
+- 🥽 **Prototype:** the game now plays in a real headset (Quest 3 through Virtual Desktop): Tefa looked around and played; the first headset build is out as [0.1.0](https://github.com/TefMeister/prototype-vr/releases/tag/v0.1.0).
 - 🥽 **Mad Max:** the Quest controllers now work as the game's own pad, in the same layout as The Darkness (build 8, seen on the pretend headset).
 - 🥽 **Prototype:** the game's picture now reaches the headset (pretend headset, one picture for both eyes so far, only the head tilts); one freeze on loading is still to solve (build 11).
 - 🥽 **Mad Max:** worn in a real headset for the first time: the game in 3D in a Quest 3 with head tracking, first person on foot and hands that follow the controllers, at a steady frame rate; graphical glitches everywhere still, and no first person in a car yet.

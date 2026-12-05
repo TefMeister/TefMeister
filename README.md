@@ -36,7 +36,7 @@ Reverse engineering: taking the game apart to find its camera and drawing code, 
 
 | Game | Engine | Where it stands | Updated | Repo |
 | --- | --- | --- | --- | --- |
-| **Prototype** (2009) | Titanium | 🏆 Real first person in the game with arms and wrists following the controllers, and the game's picture now reaches the headset (pretend headset, one eye for now; one freeze on loading still to solve). | 12-05 | [prototype-vr](https://github.com/TefMeister/prototype-vr) |
+| **Prototype** (2009) | Titanium | 🏆 Plays in a real headset (Quest 3): head tracking, first person, arms following the controllers; first headset build published as 0.1.0 (flat picture for now, the body sits too low: fix built). | 12-05 | [prototype-vr](https://github.com/TefMeister/prototype-vr) |
 | **Mad Max** (2015) | Apex Engine | 🥽 First worn in a real headset: the game in 3D with head tracking, first person on foot and hands that follow the controllers; the Quest controllers now work as the game's pad (pretend headset); graphical glitches everywhere, no first person in a car yet. | 12-05 | [mad-max-vr](https://github.com/TefMeister/mad-max-vr) |
 | **Enslaved: Odyssey to the West** | Unreal Engine 3 | 🔧 Tidied the head-tilt log so it shows the game's real camera angle. | 10-15 | [enslaved-vr](https://github.com/TefMeister/enslaved-vr) |
 | **Prince of Persia** (2008) | Scimitar | 🔧 Found where the follow camera sets its distance and height. | 11-01 | [prince-of-persia-2008-vr](https://github.com/TefMeister/prince-of-persia-2008-vr) |
