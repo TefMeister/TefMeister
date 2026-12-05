@@ -8,6 +8,8 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-05
 
+- 🥽 **Mad Max:** first person on foot works in the game on the pretend headset: the eye at Max's head, his own body hidden, and our own controller hands held palms-in (build 6, not yet worn).
+- 🥽 **Prototype:** real first person: the eye now sits at Alex's eyes instead of a metre above his head, his head is hidden, and the wrist turn is seen working in the game (build 10, not yet worn).
 - 🥽 **Prototype:** Alex's wrists now turn with the controllers as well as his arms following them; the twist was worked out from his hand's own axes and passes its offline test (build 8, not yet run in the game).
 - 🥽 **Silent Hill 2:** found why the health items never worked from the hand: the game heals on a tap or a long hold of its button, and the mod sent neither; built both, with the drink and syringe taken the way Tefa asked, plus first person kept in vaults, squeezes and memory spots and the melee whoosh muted (build 60, not yet worn).
 - 🥽 **Silent Hill 2:** the right eye showing a brighter picture than the left, with its fog further away, is traced and cured on the pretend headset: each eye keeps its own stores of the scene's light, and one was left stale after a load or a big jump; the mod now refreshes both (build 59, not yet worn).
