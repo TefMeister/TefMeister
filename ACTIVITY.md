@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-05
 
+- 🥽 **Silent Hill 2:** found why the health items never worked from the hand: the game heals on a tap or a long hold of its button, and the mod sent neither; built both, with the drink and syringe taken the way Tefa asked, plus first person kept in vaults, squeezes and memory spots and the melee whoosh muted (build 60, not yet worn).
 - 🥽 **Silent Hill 2:** the right eye showing a brighter picture than the left, with its fog further away, is traced and cured on the pretend headset: each eye keeps its own stores of the scene's light, and one was left stale after a load or a big jump; the mod now refreshes both (build 59, not yet worn).
 - 🥽 **Silent Hill 2:** the double picture that showed when turning the head is cured: Tefa tried the fixes one by one in the headset, and UEVR's own stereo fix took it away; the flashlight now sits right in the hand with its beam lined up and without the dark spot in the middle (build 58, not yet worn).
 
