@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-05
 
+- 🥽 **Silent Hill 2:** 72 frames a second in the foggy town street, worn: the headset app's Medium picture plus the fog drawn in fewer depth layers, the look kept (build 61).
 - 🧰 **0ut-0f-f0cus:** the stand-in game pad now tells a game it is plugged in from the very start; Prototype asked first, heard "not connected" and never read the pad (fixed and self-tested, passed on to the MCP Game Bridge and Prototype's copy).
 - 🥽 **Mad Max:** first person on foot works in the game on the pretend headset: the eye at Max's head, his own body hidden, and our own controller hands held palms-in (build 6, not yet worn).
 - 🥽 **Prototype:** real first person: the eye now sits at Alex's eyes instead of a metre above his head, his head is hidden, and the wrist turn is seen working in the game (build 10, not yet worn).
