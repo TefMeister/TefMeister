@@ -6,8 +6,13 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-07
+
+- ⏸ **IT NEVER GETS OLD WHEN SOMETHING BLOWS UP IN VR!:** the plain Tale of Two Wastelands VR setup Tefa now plays is written down step by step, with every file kept on the PC, so it can be installed again from nothing.
+
 ## 2026-12-06
 
+- 🥽 **Silent Hill 2:** the bounce light stays on everywhere now (Tefa's choice, one look throughout); tried every quality setting, none makes it cheaper.
 - 🥽 **The Darkness:** the Enhanced VR Presence window now works on it too: the camera flies round Jackie's hands and gun while they stay still, and the grip zones tune live (on the pretend headset).
 - 🥽 **Silent Hill 2:** the dull puddle reflections sharpened by one setting (tree and pole shapes clear in both eyes, on the simulator); the power lines cannot be added to them without ray tracing.
 - 🥽 **Village:** the Enhanced VR Presence window, tried through by Tefa: saves per gun, a finish mark that lets the game push the magazine home, stretching arms back, playing with keys and mouse, hotkeys, per-slider undo, colour themes.
