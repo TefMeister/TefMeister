@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-06
 
+- 🥽 **Village:** the Enhanced VR Presence window saves a whole setup to one file, puts the held hand on each grip zone of the gun to tune it to the millimetre, and picks a part with a click on the game's picture (checked by robot hands).
 - 🥽 **Village:** a move in the Enhanced VR Presence window is now made of key frames: the magazine runs exactly from key to key (checked by robot hands), so it can be steered round the handle and straight up into the gun.
 - 🥽 **Village:** Tefa tried the Enhanced VR Presence window at the monitor: stepping the pistol's magazine insert frame by frame and flying the camera round the gun work, and the plan for its next step is written.
 
