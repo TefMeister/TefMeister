@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-06
 
+- 🥽 **Silent Hill 2:** the dull puddle reflections sharpened by one setting (tree and pole shapes clear in both eyes, on the simulator); the power lines cannot be added to them without ray tracing.
 - 🥽 **Village:** the Enhanced VR Presence window, tried through by Tefa: saves per gun, a finish mark that lets the game push the magazine home, stretching arms back, playing with keys and mouse, hotkeys, per-slider undo, colour themes.
 - 🥽 **Village:** the Enhanced VR Presence window saves a whole setup to one file, puts the held hand on each grip zone of the gun to tune it to the millimetre, and picks a part with a click on the game's picture (checked by robot hands).
 - 🥽 **Village:** a move in the Enhanced VR Presence window is now made of key frames: the magazine runs exactly from key to key (checked by robot hands), so it can be steered round the handle and straight up into the gun.
