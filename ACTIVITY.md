@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-08
+
+- ⏸ **IT NEVER GETS OLD (Fallout VR):** the fresh TTW VR now has clearer water colours and the NMC texture pack in, and the far view (the distant land) is planned as its own mods, ready to go into the finished modlist.
+
 ## 2026-12-07
 
 - ⏸ **IT NEVER GETS OLD (Fallout VR):** our fixes for the sky rings and the water line are rebuilt on the fresh TTW VR, and every mod, setting and step is now written down in one trail, so the whole setup can be rebuilt from nothing.
