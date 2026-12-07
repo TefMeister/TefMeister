@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-07
 
+- 🧰 **Lanes 0.131.0 released:** a save can no longer quietly undo another window's save made a moment earlier; a build saved from a half-empty folder keeps its other files; new session windows open normally on the taskbar instead of out of sight; and the Workshop PC's newest faults are fixed. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.131.0)
 - ⏸ **IT NEVER GETS OLD WHEN SOMETHING BLOWS UP IN VR!:** the plain Tale of Two Wastelands VR setup Tefa now plays is written down step by step, with every file kept on the PC, so it can be installed again from nothing.
 
 ## 2026-12-06
