@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-07
 
+- ⏸ **IT NEVER GETS OLD (Fallout VR):** our fixes for the sky rings and the water line are rebuilt on the fresh TTW VR, and every mod, setting and step is now written down in one trail, so the whole setup can be rebuilt from nothing.
 - ⏸ **IT NEVER GETS OLD (Fallout VR):** the fresh TTW VR now has its two flora overhauls in (Wasteland Flora Overhaul and TTW DC Forested), added to the reinstall steps.
 - ⏸ **IT NEVER GETS OLD (Fallout VR):** plain Tale of Two Wastelands VR set up fresh from nothing with KUPOkinz's December TTWVR, following the Best of Times list; the steps and the setup scripts are kept for the next reinstall.
 - ⏸ **IT NEVER GETS OLD (Fallout VR):** every TTWVR control is looked up and written down in one page, ready for when the project comes back.

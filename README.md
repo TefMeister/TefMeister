@@ -47,7 +47,7 @@ Reverse engineering: taking the game apart to find its camera and drawing code, 
 
 | Game | Engine | Where it stands | Updated | Repo |
 | --- | --- | --- | --- | --- |
-| **IT NEVER GETS OLD WHEN SOMETHING BLOWS UP IN VR!** (earlier Atomic Fork VR): Tefa's own Tale of Two Wastelands modlist for VR on TTWVR, built upon SpringHeelJon's Begin Again (credited, not affiliated) | Gamebryo (Fallout: New Vegas) | ⏸ Paused for now; plain TTW VR set up again from nothing with KUPOkinz's December TTWVR, now with the two flora overhauls in, the steps and every control written down. | 12-07 | [it-never-gets-old-vr](https://github.com/TefMeister/it-never-gets-old-vr) |
+| **IT NEVER GETS OLD WHEN SOMETHING BLOWS UP IN VR!** (earlier Atomic Fork VR): Tefa's own Tale of Two Wastelands modlist for VR on TTWVR, built upon SpringHeelJon's Begin Again (credited, not affiliated) | Gamebryo (Fallout: New Vegas) | ⏸ Paused for now; plain TTW VR set up again from nothing with KUPOkinz's December TTWVR, now with the two flora overhauls in and our sky and water fixes rebuilt on it; every mod, setting and step written down so it can be rebuilt from nothing. | 12-07 | [it-never-gets-old-vr](https://github.com/TefMeister/it-never-gets-old-vr) |
 | **XIII** (2003) | Unreal Engine 2 | ⏸ Paused for now. | 11-04 | [XIII2003-vr](https://github.com/TefMeister/XIII2003-vr) |
 | **Brutal Doom** (Doom 1 and 2) | GZDoom | ⏸ Paused for now. | 11-04 | [brutal-doom-3d-guns](https://github.com/TefMeister/brutal-doom-3d-guns) |
 | **The Witcher 2** (2011) | REDengine | ⏸ Paused for now. | 11-04 | [witcher-2-vr](https://github.com/TefMeister/witcher-2-vr) |
