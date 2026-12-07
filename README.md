@@ -17,6 +17,7 @@ story is in each repo. Each game sits in the group that matches its status.
 
 | Game | Engine | Where it stands | Updated | Repo |
 | --- | --- | --- | --- | --- |
+| **IT NEVER GETS OLD WHEN SOMETHING BLOWS UP IN VR!** (earlier Atomic Fork VR): Tefa's own Tale of Two Wastelands modlist for VR on TTWVR, built upon SpringHeelJon's Begin Again (credited, not affiliated) | Gamebryo (Fallout: New Vegas) | 🥽 Back in work (Tefa's word, 12-08) as our own TTW VR modlist on KUPOkinz's December TTWVR: the far view's building blocks are in and its generator is set up, the list was checked against Begin Again 6.1.0 (592 of 606 download links match, the rest explained), and every mod, setting and step is written down so it can be rebuilt from nothing. | 12-08 | [it-never-gets-old-vr](https://github.com/TefMeister/it-never-gets-old-vr) |
 | **Condemned 2: Bloodshot** (2008) | Xbox 360 static recompilation (ReXGlue) | 🥽 The hands now follow the motion controllers through the game's own arm movement (build 4), the Quest controllers work as the gamepad, and the main menu has a Quit line where Multiplayer was; all checked on the pretend headset, not yet worn. Real swings for melee are next. | 11-12 | [condemned-2-vr](https://github.com/TefMeister/condemned-2-vr) |
 | **Psychonauts** (2005) | Double Fine engine | 🥽 Fixed the head-turn glitch; the picture now turns with the head on the pretend headset. | 10-29 | [psychonauts-vr](https://github.com/TefMeister/psychonauts-vr) |
 | **Alice: Madness Returns** (2011) | Unreal Engine 3 | 🥽 The picture now reaches the headset simulator through OpenXR. | 10-26 | [alice-madness-returns-vr](https://github.com/TefMeister/alice-madness-returns-vr) |
@@ -47,7 +48,6 @@ Reverse engineering: taking the game apart to find its camera and drawing code, 
 
 | Game | Engine | Where it stands | Updated | Repo |
 | --- | --- | --- | --- | --- |
-| **IT NEVER GETS OLD WHEN SOMETHING BLOWS UP IN VR!** (earlier Atomic Fork VR): Tefa's own Tale of Two Wastelands modlist for VR on TTWVR, built upon SpringHeelJon's Begin Again (credited, not affiliated) | Gamebryo (Fallout: New Vegas) | ⏸ Paused for now; plain TTW VR set up again from nothing with KUPOkinz's December TTWVR, now with the flora overhauls, new water colours and the NMC texture pack in and our sky and water fixes rebuilt on it; the far view (distant land) is planned next. Every mod, setting and step is written down so it can be rebuilt from nothing. | 12-08 | [it-never-gets-old-vr](https://github.com/TefMeister/it-never-gets-old-vr) |
 | **XIII** (2003) | Unreal Engine 2 | ⏸ Paused for now. | 11-04 | [XIII2003-vr](https://github.com/TefMeister/XIII2003-vr) |
 | **Brutal Doom** (Doom 1 and 2) | GZDoom | ⏸ Paused for now. | 11-04 | [brutal-doom-3d-guns](https://github.com/TefMeister/brutal-doom-3d-guns) |
 | **The Witcher 2** (2011) | REDengine | ⏸ Paused for now. | 11-04 | [witcher-2-vr](https://github.com/TefMeister/witcher-2-vr) |

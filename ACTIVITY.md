@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-08
 
+- 🥽 **IT NEVER GETS OLD (Fallout VR):** back in work as Tefa's own TTW VR modlist: the far view's building blocks are in and its generator is set up, and the list was checked against Begin Again 6.1.0, with 592 of 606 download links matching and the rest explained.
 - ⏸ **IT NEVER GETS OLD (Fallout VR):** the fresh TTW VR now has clearer water colours and the NMC texture pack in, and the far view (the distant land) is planned as its own mods, ready to go into the finished modlist.
 
 ## 2026-12-07
