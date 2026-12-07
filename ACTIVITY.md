@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-07
 
+- ⏸ **IT NEVER GETS OLD (Fallout VR):** plain Tale of Two Wastelands VR set up fresh from nothing with KUPOkinz's December TTWVR, following the Best of Times list; the steps and the setup scripts are kept for the next reinstall.
 - ⏸ **IT NEVER GETS OLD (Fallout VR):** every TTWVR control is looked up and written down in one page, ready for when the project comes back.
 - 🥽 **THE DARKNESS:** Jackie's body follows the headset the Village way: past a 25 degree free zone it turns after your head with a small lag while the picture holds still, and stepping in the room walks him after you (port b082, checked on the pretend headset, not yet worn).
 - 🥽 **THE DARKNESS:** every gun now points where the hand points: the game had drawn every gun turned 28 to 35 degrees to the right in Jackie's hand (the cause of "aims a little to the right"); each gun now takes its own hand angle by itself, and the pistol's magazine and the shotgun's pump take the left hand as on Village (port b081, checked on the pretend headset, not yet worn).
