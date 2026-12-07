@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-07
 
+- ⏸ **IT NEVER GETS OLD (Fallout VR):** every TTWVR control is looked up and written down in one page, ready for when the project comes back.
 - 🥽 **THE DARKNESS:** Jackie's body follows the headset the Village way: past a 25 degree free zone it turns after your head with a small lag while the picture holds still, and stepping in the room walks him after you (port b082, checked on the pretend headset, not yet worn).
 - 🥽 **THE DARKNESS:** every gun now points where the hand points: the game had drawn every gun turned 28 to 35 degrees to the right in Jackie's hand (the cause of "aims a little to the right"); each gun now takes its own hand angle by itself, and the pistol's magazine and the shotgun's pump take the left hand as on Village (port b081, checked on the pretend headset, not yet worn).
 - 🥽 **THE DARKNESS:** every gun has its own grip zones on its own parts (the pump, the front grip, the cocking handle, the magazine), read from the game's own models and laid out the way Village does it; the game tells the guns apart by itself, the shotgun checked on the pretend headset (port b077, not yet worn).
