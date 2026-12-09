@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-09
 
+- 🥽 **Silent Hill 2:** vaults, squeezes and crawls are now seen through James's eyes: the view rides his head for the whole move and glides back afterwards (build 74, worn by Tefa and liked).
 - 🥽 **Silent Hill 2:** the ordinary enemies no longer grab you (build 66, proven on the pretend headset at the first Lying Figure: 11 attacks in a minute without a grab, where the unchanged enemy grabbed every time; bosses are left alone), and the town is now lit right after the "press any button" screen however long you wait on it (build 65, 4 loads of 4).
 - 🔧 **Hand Poser:** download v0.11 is out, with the four new spots for Village's GM 79 grenade launcher (the top of the barrel and the three spent-shell steps); its self-test passes, the spots are not yet posed in the headset.
 - 🥽 **Resident Evil Village:** a hand at a spot on the gun now takes that spot's finger pose from Hand Poser's per-gun files, eased in, and a FIRE button holds the next shot on its first frame and steps it frame by frame (slide and all); Enhanced VR Presence works with the controller buttons in the headset, the first step to one app for desktop and VR (build 217, proven with robot hands on the pretend headset).
