@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-09
 
+- 🔧 **Hand Poser:** download v0.11 is out, with the four new spots for Village's GM 79 grenade launcher (the top of the barrel and the three spent-shell steps); its self-test passes, the spots are not yet posed in the headset.
 - 🥽 **Resident Evil Village:** a hand at a spot on the gun now takes that spot's finger pose from Hand Poser's per-gun files, eased in, and a FIRE button holds the next shot on its first frame and steps it frame by frame (slide and all); Enhanced VR Presence works with the controller buttons in the headset, the first step to one app for desktop and VR (build 217, proven with robot hands on the pretend headset).
 - 🥽 **Silent Hill 2:** both eyes sharing one map of what blocks the light works in the running game (pretend headset: one map updated once a frame, the eyes level through loads, jumps and a walk, 10 of 10 starts clean); it is on by default from build 64, and the light refresh after a load no longer needs the costly map rebuild.
 - 🥽 **Resident Evil Village:** the marker balls that show each grip zone around the gun were invisible; the cause was found in the running game and fixed (build 215, seen on the pretend headset): a model put on a new object the instant its file is first asked for never finishes loading, and the paint file used on the balls drew nothing at all. Also proven: the firing animation can be frozen and stepped frame by frame, the base for a FIRE slider.
