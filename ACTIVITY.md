@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-09
+
+- 🥽 **Silent Hill 2:** the reason the two eyes can drift apart in brightness was followed into the game's program file: the engine already has a way for two views to share one map of what blocks the light, it is just never used for the two eyes. Build b063 can switch it on; its test on the pretend headset is next.
+
 ## 2026-12-08
 
 - 🥽 **IT NEVER GETS OLD (Fallout VR):** playable at the desk on the pretend headset with an Xbox pad (new in Lanes 0.132.0); the floating papers outside Vault 101 were measured (flat sheets 1.5 to 15 cm over a bending road, from the original game), and all 217 tree and bush models of both wastelands were listed for swaying branches, the next job.
