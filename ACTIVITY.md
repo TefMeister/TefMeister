@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-10
 
+- 🧰 **Lanes 0.133.0:** a finished session now lets go of its game by itself, so a new window is no longer refused by an old one that is done; and the live checker and State-o-matiC say the moment the player is hurt or dies (Silent Hill 2 first).
 - 🥽 **Silent Hill 2:** build 79 draws less: fixed lamps no longer redraw shadows for moving things every frame, worth 1.3 ms at the heaviest spot on the simulator (12.6 against 13.95 ms), with a switch file to flip it in the headset.
 - 🥽 **Silent Hill 2:** a cause found for the frame rate at the heaviest spot (the prison armory): one processor thread, the one that hands drawing commands to the graphics card, is busy 95 % of every frame, so picture size and light quality change nothing there; two settings that cut drawing work save about 1 ms each (measured on the simulator, waiting for Tefa's eyes). The engine's coarser shading at the eye's edges was unlocked, measured and dropped: it saves nothing.
 - 🥽 **Silent Hill 2:** in vaults, squeezes and crawls James's body is now hidden and your VR arms stay while the view rides his head, the squeeze view keeps off the wall, and the flat cutscene screen waits for the camera before it goes (build 78, worn by Tefa: "the vaults are really good now").
