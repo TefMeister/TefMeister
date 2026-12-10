@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-11
+
+- 🥽 **Silent Hill 2:** the drawing work now runs on several processor cores in a test (build 86, off by default): ten minutes without a crash, the same picture, a quarter less work on the one busy thread, about half a millisecond a frame so far; and the mod now says when the game is paused, so a paused game can no longer be timed by mistake.
+
 ## 2026-12-10
 
 - 🥽 **Silent Hill 2:** a cause found for the one busy processor thread at the heaviest spot: the engine's switch for sharing the drawing work across cores is already on, but the part that draws nearly everything (the decals too) asks for the one-core way every time, by a fixed value in its code. Changing that one call is the next test; nothing was changed yet.
