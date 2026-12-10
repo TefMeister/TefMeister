@@ -6,6 +6,11 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-10
+
+- 🥽 **Silent Hill 2:** in vaults, squeezes and crawls James's body is now hidden and your VR arms stay while the view rides his head, the squeeze view keeps off the wall, and the flat cutscene screen waits for the camera before it goes (build 78, worn by Tefa: "the vaults are really good now").
+- 🥽 **Resident Evil Village:** the zone spheres are solid now, so the hand and the gun show in front of them (build 219).
+
 ## 2026-12-09
 
 - 🥽 **Silent Hill 2:** vaults, squeezes and crawls are now seen through James's eyes: the view rides his head for the whole move and glides back afterwards (build 74, worn by Tefa and liked).
