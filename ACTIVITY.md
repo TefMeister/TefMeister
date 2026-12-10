@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-10
 
+- 🥽 **Silent Hill 2:** a cause found for the one busy processor thread at the heaviest spot: the engine's switch for sharing the drawing work across cores is already on, but the part that draws nearly everything (the decals too) asks for the one-core way every time, by a fixed value in its code. Changing that one call is the next test; nothing was changed yet.
 - 🥽 **Silent Hill 2:** hiding the decals nobody can see was built two ways and measured (build 85): the better one saves only 0.15 ms, the other costs time and was dropped, so most decals at the heaviest spot are ones you do see; the second decal step is the next lever.
 - 🥽 **Silent Hill 2:** found what keeps one processor thread 98 % busy at the heaviest spot: of 4,400 draws a frame only 320 are the scene itself and 2,500 are decals (stains and marks), which the engine draws even behind walls. A doubled decal step is now off (750 fewer draws, about 0.8 ms, the same picture); new tools count every graphics command per frame, so the next cuts are measured, not guessed.
 - 🥽 **Silent Hill 2:** every test save now has a name taken from its own file, so a run meant for the town start really starts at the big map; and a switch that keeps shadows on only the nearest lamps saves another 0.4 to 0.8 ms at the heaviest spot, measured, at the cost of light leaking through walls (off until Tefa has looked).
