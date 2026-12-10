@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-10
 
+- 🧰 **Lanes 0.135.0:** nothing piles up any more: every fault gets a number and an owner (a game's fault goes straight onto its board as work, a Lanes fault waits for a fix round you start, with a reminder until then), the Keeper no longer opens a window every hour for jobs it cannot do, and one count names any to-do list over its limit. The fault list went from 336 open rows to 113 Lanes faults waiting, 47 on game boards and 37 fixes still to be seen working; 131 were closed as fixed or no longer true.
 - 🧰 **Lanes 0.134.0:** the headset test list stays short: one line per feature, games waiting for a fresh start left out, and every save tidies the boards it touched (this week's list went from 425 lines to 132, most of the rest already marked done); the Keeper's window now opens behind the game on the taskbar, and the live checker no longer cries "hung" while a VR game is drawing.
 - 🧰 **Lanes 0.133.0:** a finished session now lets go of its game by itself, so a new window is no longer refused by an old one that is done; and the live checker and State-o-matiC say the moment the player is hurt or dies (Silent Hill 2 first).
 - 🥽 **Silent Hill 2:** build 79 draws less: fixed lamps no longer redraw shadows for moving things every frame, worth 1.3 ms at the heaviest spot on the simulator (12.6 against 13.95 ms), with a switch file to flip it in the headset.
