@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-10
 
+- 🥽 **Silent Hill 2:** a cause found for the frame rate at the heaviest spot (the prison armory): one processor thread, the one that hands drawing commands to the graphics card, is busy 95 % of every frame, so picture size and light quality change nothing there; two settings that cut drawing work save about 1 ms each (measured on the simulator, waiting for Tefa's eyes). The engine's coarser shading at the eye's edges was unlocked, measured and dropped: it saves nothing.
 - 🥽 **Silent Hill 2:** in vaults, squeezes and crawls James's body is now hidden and your VR arms stay while the view rides his head, the squeeze view keeps off the wall, and the flat cutscene screen waits for the camera before it goes (build 78, worn by Tefa: "the vaults are really good now").
 - 🥽 **Resident Evil Village:** the zone spheres are solid now, so the hand and the gun show in front of them (build 219).
 
