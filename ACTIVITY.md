@@ -9,7 +9,7 @@ story of any project, open its repo and read `modding-notes/`.
 ## 2026-12-11
 
 - 🥽 **Ashes 2063:** the office chair from Meshy now exists in eight looks (an armrest off, no wheels, a wreck on its side and more), ready to become cube props.
-- 🥽 **Silent Hill 2:** the drawing work now runs on several processor cores in a test (build 86, off by default): ten minutes without a crash, the same picture, a quarter less work on the one busy thread, about half a millisecond a frame so far; and the mod now says when the game is paused, so a paused game can no longer be timed by mistake.
+- 🥽 **Silent Hill 2:** the drawing work now runs on several processor cores in a test (build 86, off by default): ten minutes without a crash, the same picture, a quarter less work on the one busy thread, about half a millisecond a frame indoors (it loses as much outdoors, so it stays a switch); and the mod now says when the game is paused, so a paused game can no longer be timed by mistake.
 
 ## 2026-12-10
 
