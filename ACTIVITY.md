@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-11
 
+- 🥽 **Ashes 2063:** the cube enemies got faces you can read (eyes, nose and mouth, even in cubes), and two more enemies, the savage cannibal and the Pitfiend, are in the game as cube models (flat screen; no leg moves yet). [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/enemies/README.md)
 - 🧰 **Lanes 0.135.13 and 0.135.14:** two more fix batches released: the headset recording keeps to one file when its picture changes size, programs installed for one user update in seconds instead of waiting half an hour, a game now says the moment it is in play (or that it is stuck), so no session sits waiting on a start script, and the Keeper keeps the front-page jobs it is handed.
 - 🧰 **Lanes 0.135.11 and 0.135.12:** two more fix batches released: a VR game is no longer called frozen while its mod is alive, a game started from a test copy has its log watched, the temperature logger's lines are copied safely and a stalled logger is noticed, and an update note names every version in between; checked live on Silent Hill 2 with the pretend headset.
 - 🧰 **The Optimizer 0.1.2:** the faults from its first real-headset run fixed: a change that buys nothing is taken back, a stop that is not a crash is tried again, a leftover crash box is closed before a start, and the installer builds first.
