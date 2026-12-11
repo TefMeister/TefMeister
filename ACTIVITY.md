@@ -8,6 +8,8 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-11
 
+- 🧰 **Lanes 0.135.11 and 0.135.12:** two more fix batches released: a VR game is no longer called frozen while its mod is alive, a game started from a test copy has its log watched, the temperature logger's lines are copied safely and a stalled logger is noticed, and an update note names every version in between; checked live on Silent Hill 2 with the pretend headset.
+- 🧰 **The Optimizer 0.1.2:** the faults from its first real-headset run fixed: a change that buys nothing is taken back, a stop that is not a crash is tried again, a leftover crash box is closed before a start, and the installer builds first.
 - 🥽 **The Darkness + Village:** Enhanced VR Presence's Collision tab now builds itself from what each game offers (two switches and three sizes in Village, four and four in The Darkness), and The Darkness takes finger poses with the trigger pulled; proven on the pretend headset (Village build 226, Darkness port b086).
 - 🥽 **The Darkness:** the Enhanced VR Presence window now reaches the game: the gun's aim and size, finger poses per gun, the holster spots on the body and a left hand held on a grip zone, each proven on the pretend headset (ports b084 and b085).
 - 🥽 **Visceral — RE8 (Village):** the mod answers its tuning numbers by name, so Enhanced VR Presence's Holsters tab is one tab for both Village and The Darkness (build 225).
