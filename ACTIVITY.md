@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-11
 
+- 🧰 **Lanes 0.135.1 to 0.135.7:** the first fix rounds, started by Tefa, fixed about forty faults: the Keeper no longer crashes on an emoji and wakes itself for a second hand-over, the front page has one writer, the uninstall takes VR Bench off too, and a newcomer's menu routes stay on their own PC unless the repo is theirs.
 - 🥽 **Ashes 2063:** the office chair from Meshy now exists in eight looks (an armrest off, no wheels, a wreck on its side and more), ready to become cube props.
 - 🥽 **Silent Hill 2:** the drawing work now runs on several processor cores in a test (build 86, off by default): ten minutes without a crash, the same picture, a quarter less work on the one busy thread, about half a millisecond a frame indoors (it loses as much outdoors, so it stays a switch); and the mod now says when the game is paused, so a paused game can no longer be timed by mistake.
 
