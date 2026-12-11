@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-12
+
+- 🥽 **Ashes 2063:** the wasteland got variety: savage cannibals and Pitfiends now come in two looks and office chairs in eight, picked at random, and three new guns from Meshy are in the game (silenced machine pistol, Michonne Ultra, Classic Shotgun; flat screen). [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/enemies/README.md)
+
 ## 2026-12-11
 
 - 🥽 **Ashes 2063:** the cube enemies got faces you can read (eyes, nose and mouth, even in cubes), and two more enemies, the savage cannibal and the Pitfiend, are in the game as cube models (flat screen; no leg moves yet). [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/enemies/README.md)
