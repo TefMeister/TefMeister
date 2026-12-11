@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-11
 
+- 🥽 **The Darkness + Village:** Enhanced VR Presence's Collision tab now builds itself from what each game offers (two switches and three sizes in Village, four and four in The Darkness), and The Darkness takes finger poses with the trigger pulled; proven on the pretend headset (Village build 226, Darkness port b086).
 - 🥽 **The Darkness:** the Enhanced VR Presence window now reaches the game: the gun's aim and size, finger poses per gun, the holster spots on the body and a left hand held on a grip zone, each proven on the pretend headset (ports b084 and b085).
 - 🥽 **Visceral — RE8 (Village):** the mod answers its tuning numbers by name, so Enhanced VR Presence's Holsters tab is one tab for both Village and The Darkness (build 225).
 - 🧰 **Lanes 0.135.8 to 0.135.10:** three more fix batches released: a game started by hand now holds the one-game lock, frames are timed only while the game is in play, setup asks less and says how long it takes, and the guards and Gold Digger see more.
