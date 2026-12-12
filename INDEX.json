@@ -240,7 +240,7 @@
       "engine": "bespoke in-house",
       "renderer": "Direct3D 9",
       "injection": "proxy d3d9.dll",
-      "stage": "Stereo + 6DOF head tracking in a real headset (v0.1.8-alpha public, 2026-09-12). 2026-10-29: OpenXR runs on the simulator, and the head-follow glitch (a broken depth value in the camera) is fixed; next, wearing it.",
+      "stage": "Paused (2026-11-25): someone else is making its VR mod (maker not public yet). Before: Stereo + 6DOF head tracking in a real headset (v0.1.8-alpha public, 2026-09-12). 2026-10-29: OpenXR runs on the simulator, and the head-follow glitch (a broken depth value in the camera) is fixed; next, wearing it.",
       "source_of_truth": "psychonauts-vr/dev-archive/tools/proxy-d3d9/",
       "latest_release": "v0.1.8-alpha",
       "release_status": "EARLY DEVELOPMENT pre-release, published 2026-09-13 - not ready for a playthrough; carries a motion-sickness caution"
@@ -529,7 +529,7 @@
       "developer": "Ubisoft Montreal",
       "engine": "Dunia",
       "renderer": "Direct3D 9 and Direct3D 11 (two builds)",
-      "stage": "First VR build released (2026-10-11): real depth on a floating screen, smooth. Head tracking and per-eye projection views built 2026-10-15 [compile-verified], first simulator run next."
+      "stage": "Paused (2026-11-25): someone else makes its VR mod, DrGonzaga's Blood Dragon VR (https://github.com/DrGonzaga/blood-dragon-vr, beta v0.74, 2026-11-30). Before: First VR build released (2026-10-11): real depth on a floating screen, smooth. Head tracking and per-eye projection views built 2026-10-15 [compile-verified], first simulator run next."
     },
     {
       "repo": "deus-ex-mankind-divided-vr",
