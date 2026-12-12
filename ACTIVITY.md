@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-12
 
+- 🧰 **PCVR Performance Optimizer 0.1.23:** a Frozen / crashed button that throws a run's readings away and starts over; games found in GOG and Epic too, plus a Find game... button for any folder; the pretend headset's hands now hold the gun forward instead of hanging down.
 - 🧰 **PCVR Performance Optimizer 0.1.21:** guided mode: with no AI you stay at the controls, and the window stays on top and walks you through every step (start the game and go to the place, DONE; close it, CLOSED). Every game with a pack now runs without AI.
 - 🧰 **PCVR Performance Optimizer 0.1.17 and 0.1.18:** two downloads, AI-assisted and Standalone (no AI at all); Resident Evil Village toured on the pretend headset both ways with the same result, snapshots at every key point; a Share button for sending a tour's report; games' different drawing methods tried and the fastest kept.
 - 🧰 **PCVR Performance Optimizer 0.1.16:** The Optimizer got a fitting name (Tefa's pick); its GitHub page moved with it (the old address still works).
