@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-12
 
+- 🧰 **The Optimizer 0.1.15:** the Pimax Dream Air joins the headset list, built from Pimax's public specs: the pretend headset takes its full picture and view, and the result says it was not measured on the real thing.
 - 🧰 **The Optimizer 0.1.14:** a newcomer's look at it on a fresh PC: the Learn box explained (and a question before it uses your AI account), a plain line when no game is found, the rules in plain words.
 - 🧰 **The Optimizer 0.1.13:** headset profiles: pick Quest 3 or Quest 2 (the one found on the PC comes first), only that headset's refresh rates are offered, and runs with nobody wearing it pretend to be that headset.
 - 🧰 **The Optimizer 0.1.5 to 0.1.12:** a feature round: pick the headset's rate (72 to 144), three new games (The Darkness, Resident Evil Village, Fallout's HD packs measured, never removed), a mode that drafts a new game's setup by itself, a guard that refuses any setting adding jitter or eye lag, every run kept for Gold Digger, each game's rules in the window, a page for other AI agents, and a result that says where it started and what helped. Its first whole tour of The Darkness found every busy place short of 72 and a smaller drawing size helping four of five.
