@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-12
 
+- 🧰 **PCVR Performance Optimizer 0.1.17 and 0.1.18:** two downloads, AI-assisted and Standalone (no AI at all); Resident Evil Village toured on the pretend headset both ways with the same result, snapshots at every key point; a Share button for sending a tour's report; games' different drawing methods tried and the fastest kept.
 - 🧰 **PCVR Performance Optimizer 0.1.16:** The Optimizer got a fitting name (Tefa's pick); its GitHub page moved with it (the old address still works).
 - 🧰 **The Optimizer 0.1.15:** the Pimax Dream Air joins the headset list, built from Pimax's public specs: the pretend headset takes its full picture and view, and the result says it was not measured on the real thing.
 - 🧰 **The Optimizer 0.1.14:** a newcomer's look at it on a fresh PC: the Learn box explained (and a question before it uses your AI account), a plain line when no game is found, the rules in plain words.
