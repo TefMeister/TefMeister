@@ -399,7 +399,7 @@
       "year": 2011,
       "developer": "Spicy Horse",
       "engine": "Unreal Engine 3",
-      "stage": "Stereo + 6DOF head tracking, v0.1.0-alpha public. 2026-10-26: OpenXR output built (off by default) and run in the game on the OpenXR Simulator: both eyes, stereo check PASS, head turn follows; left+right frames paired with one head pose. Real headset next.",
+      "stage": "Paused (2026-12-12): someone else is making its VR mod. Before: Stereo + 6DOF head tracking, v0.1.0-alpha public. 2026-10-26: OpenXR output built (off by default) and run in the game on the OpenXR Simulator: both eyes, stereo check PASS, head turn follows; left+right frames paired with one head pose. Real headset next.",
       "renderer": "Direct3D 9",
       "latest_release": "v0.1.0-alpha",
       "release_status": "EARLY DEVELOPMENT pre-release, published 2026-09-13 - not ready for a playthrough; carries a motion-sickness caution"
@@ -502,7 +502,7 @@
       "developer": "Quantic Dream",
       "engine": "Quantic Dream engine",
       "renderer": "Direct3D 11",
-      "stage": "2026-10-29: the code that sends the game's picture to the headset is built and works outside the game (simulator) [measured 2026-10-29, n=1]; head tracking already works in the real headset [verified-live 2026-10-25, n=1]. Next: the picture in the game, then stereo."
+      "stage": "Paused (2026-12-12): someone else is making its VR mod. Before: 2026-10-29: the code that sends the game's picture to the headset is built and works outside the game (simulator) [measured 2026-10-29, n=1]; head tracking already works in the real headset [verified-live 2026-10-25, n=1]. Next: the picture in the game, then stereo."
     },
     {
       "repo": "prey-2017-vr",
@@ -547,7 +547,7 @@
       "developer": "People Can Fly",
       "engine": "Unreal Engine 3",
       "renderer": "Direct3D 11",
-      "stage": "Early RE. 2026-10-16: the headset bridge (from Metro Exodus) and each eye's own headset lens are built and tested without the game; both eyes already render side by side with the HUD in each; next the first look through the OpenXR simulator."
+      "stage": "Paused (2026-12-12): someone else is making its VR mod. Before: Early RE. 2026-10-16: the headset bridge (from Metro Exodus) and each eye's own headset lens are built and tested without the game; both eyes already render side by side with the HUD in each; next the first look through the OpenXR simulator."
     },
     {
       "repo": "ashes-2063-weapons",
