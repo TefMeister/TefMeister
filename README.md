@@ -46,18 +46,18 @@ Reverse engineering: taking the game apart to find its camera and drawing code, 
 | **XIII** (2003) | Unreal Engine 2 | ⏸ Paused for now. | 11-04 | [XIII2003-vr](https://github.com/TefMeister/XIII2003-vr) |
 | **Brutal Doom** (Doom 1 and 2) | GZDoom | ⏸ Paused for now. | 11-04 | [brutal-doom-3d-guns](https://github.com/TefMeister/brutal-doom-3d-guns) |
 | **The Witcher 2** (2011) | REDengine | ⏸ Paused for now. | 11-04 | [witcher-2-vr](https://github.com/TefMeister/witcher-2-vr) |
-| **Metro Exodus** (2019, and the Enhanced Edition) | 4A Engine | ⏸ Paused for now. | 11-04 | [metro-exodus-vr](https://github.com/TefMeister/metro-exodus-vr) |
+| **Metro Exodus** (2019, and the Enhanced Edition) | 4A Engine | ⏸ Paused: RippeR37's Metro Exodus VR mod is in public beta | 12-12 | [metro-exodus-vr](https://github.com/TefMeister/metro-exodus-vr) |
 | **Tomb Raider** (2013) | Foundation | ⏸ Paused for now. | 11-04 | [tomb-raider-2013-vr](https://github.com/TefMeister/tomb-raider-2013-vr) |
 | **Death Stranding Director's Cut** (2022) | Decima | ⏸ Paused for now. | 11-04 | [death-stranding-vr](https://github.com/TefMeister/death-stranding-vr) |
 | **Burnout Paradise** (Remastered) | Criterion engine | ⏸ Paused for now. | 11-04 | [burnout-paradise-vr](https://github.com/TefMeister/burnout-paradise-vr) |
 | **Unreal Gold** (1998) | Unreal Engine 1 | ⏸ Paused: a VR mod already exists (Unreal Revived) | 09-26 | [unreal-gold-vr](https://github.com/TefMeister/unreal-gold-vr) |
 | **Far Cry 2** (2008) | Dunia | ⏸ Paused: another Far Cry 2 VR mod is in the works | 09-26 | [far-cry-2-vr](https://github.com/TefMeister/far-cry-2-vr) |
-| **Dead Space 2** (2011) | RenderWare-based | ⏸ Paused: chortdev is making a Dead Space trilogy VR mod | 09-26 | [dead-space-2-vr](https://github.com/TefMeister/dead-space-2-vr) |
+| **Dead Space 2** (2011) | RenderWare-based | ⏸ Paused: chortdev's Dead Space 2 VR mod is out (0.3.0) | 12-12 | [dead-space-2-vr](https://github.com/TefMeister/dead-space-2-vr) |
 | **DOOM** (2016) | id Tech 6 | ⏸ Paused: a DOOM VR mod already exists (KHARVOX) | 09-26 | [doom-2016-vr](https://github.com/TefMeister/doom-2016-vr) |
 | **Portal** (2007) | Source | ⏸ Paused: a Portal VR mod already exists (BowmanFox's portal1vr) | 09-26 | [portal-vr](https://github.com/TefMeister/portal-vr) |
 | **Prey** (2017) | CryEngine | ⏸ Paused: fholger is making a Prey VR mod | 09-26 | [prey-2017-vr](https://github.com/TefMeister/prey-2017-vr) |
 | **Manhunt** (2003) | RenderWare | ⏸ Paused: someone else is making a Manhunt VR mod | 11-02 | [manhunt-2003-vr](https://github.com/TefMeister/manhunt-2003-vr) |
-| **Psychonauts** (2005) | Double Fine engine | ⏸ Paused: someone else is making a Psychonauts VR mod | 11-25 | [psychonauts-vr](https://github.com/TefMeister/psychonauts-vr) |
+| **Psychonauts** (2005) | Double Fine engine | ⏸ Paused: aero177-jpg's Psychonauts VR port is out (0.1.0) | 12-12 | [psychonauts-vr](https://github.com/TefMeister/psychonauts-vr) |
 | **Far Cry 3: Blood Dragon** (2013) | Dunia | ⏸ Paused: DrGonzaga is making Blood Dragon VR (a playable beta, v0.74) | 12-12 | [far-cry-3-blood-dragon-vr](https://github.com/TefMeister/far-cry-3-blood-dragon-vr) |
 | **Alice: Madness Returns** (2011) | Unreal Engine 3 | ⏸ Paused: someone else is making an Alice VR mod | 12-12 | [alice-madness-returns-vr](https://github.com/TefMeister/alice-madness-returns-vr) |
 | **Heavy Rain** (2010) | Quantic Dream engine | ⏸ Paused: adore11s is making a Heavy Rain VR mod | 12-12 | [heavy-rain-vr](https://github.com/TefMeister/heavy-rain-vr) |
