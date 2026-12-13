@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-13
 
+- 🥽 **Ashes 2063:** gas cylinders burst into pieces of their own painted shell and cardboard boxes fall apart in cardboard pieces, all tumbling, bouncing and lying on the floor; the six junk pickups come in three looks each (flat screen). [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/world/SPRITE_TO_3D.md)
 - 🔧 **Lanes 0.136.1:** a new front page that says what Lanes is for: it turns Claude Code into a game developer, best for PC VR mods and good for game development in general, with every feature listed in the order the installer offers it.
 - 🥽 **Ashes 2063:** boxes, bins, trash cans, rubbish bags and loose .45 rounds come in three new looks each, picked at random, and open bins now stay hollow instead of full to the brim (flat screen). [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/world/SPRITE_TO_3D.md)
 - 🥽 **Ashes 2063:** the gas cylinders come in six looks, and they leak and burst in cube fire; every blast in the game is now cubes too, with sparks and hot bits that bounce (flat screen). [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/world/SPRITE_TO_3D.md)
