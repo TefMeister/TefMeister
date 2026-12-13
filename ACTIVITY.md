@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-13
 
+- 🥽 **Ashes 2063:** boxes, bins, trash cans, rubbish bags and loose .45 rounds come in three new looks each, picked at random, and open bins now stay hollow instead of full to the brim (flat screen). [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/world/SPRITE_TO_3D.md)
 - 🥽 **Ashes 2063:** the gas cylinders come in six looks, and they leak and burst in cube fire; every blast in the game is now cubes too, with sparks and hot bits that bounce (flat screen). [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/world/SPRITE_TO_3D.md)
 - 🧰 **Lanes 0.136.0:** free local AI makers as optional extras: pictures (ComfyUI with FLUX), pictures into coloured 3D models (TRELLIS.2, proven on a GeForce 5080), voices and sound effects, all on your own graphics card with no sign-in and no credits.
 
