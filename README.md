@@ -83,7 +83,7 @@ Tools for working with Claude Code itself, not tied to any one game.
 
 | Plugin | What it does | Where it stands | Updated | Repo |
 | --- | --- | --- | --- | --- |
-| **Lanes** | A collection of tools for flat-to-VR AI modding with Claude: skills, helper programs and checks for Claude Code that take a flat-screen PC game into VR, from the first look inside the game to the build you wear in the headset. Optional and modular as much as possible, and it ships with a rule to not say "You're right!" :) | 🔧 One PC does all the work (Developer, Tester and Keeper windows); a second PC tries each release like a stranger would. Newest: 0.135, every fault gets a number and an owner, and eleven fix rounds since (up to 0.135.14). | 12-11 | [lanes-plugin](https://github.com/TefMeister/lanes-plugin) |
+| **Lanes** | A collection of tools for flat-to-VR AI modding with Claude: skills, helper programs and checks for Claude Code that take a flat-screen PC game into VR, from the first look inside the game to the build you wear in the headset. Optional and modular as much as possible, and it ships with a rule to not say "You're right!" :) | 🔧 One PC does all the work (Developer, Tester and Keeper windows); a second PC tries each release like a stranger would. Newest: 0.136, free local AI makers (pictures, 3D models, voices, sound effects) on your own graphics card as optional extras; 0.135 gave every fault a number and an owner. | 12-13 | [lanes-plugin](https://github.com/TefMeister/lanes-plugin) |
 
 ## 🧊 Blender
 

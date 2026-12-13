@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-13
+
+- 🧰 **Lanes 0.136.0:** free local AI makers as optional extras: pictures (ComfyUI with FLUX), pictures into coloured 3D models (TRELLIS.2, proven on a GeForce 5080), voices and sound effects, all on your own graphics card with no sign-in and no credits.
+
 ## 2026-12-12
 
 - 🧰 **PCVR Performance Optimizer 0.1.23:** a Frozen / crashed button that throws a run's readings away and starts over; games found in GOG and Epic too, plus a Find game... button for any folder; the pretend headset's hands now hold the gun forward instead of hanging down.
