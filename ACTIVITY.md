@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-14
 
+- 🥽 **Ashes 2063:** shotgun shells, shell boxes, 9mm ammo, fuel canisters, slugs, .308 rounds, ammo packs, armour scrap, leather armour and painkillers in three cube looks each, picked at random in the game (flat screen); every made picture, 3D model, cube model, sound and move now carries an ID that leads back to the picture and its prompt. [IDs](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/assets/README.md)
 - 🥽 **Visceral RE8 (Village):** every gun's moving part (slide, bolt, pump) can now be pulled frame by frame in the Enhanced VR Presence window or by hand, with the hand's place and fingers set at key points along the pull and blended between them; and a grip zone's sphere turns see-through while the hand is inside it (pretend headset). [Notes](https://github.com/TefMeister/visceral-re8-vr/blob/main/modding-notes/2026-12-14b-re8-140-part-moves-built-and-measured.md)
 
 ## 2026-12-13
