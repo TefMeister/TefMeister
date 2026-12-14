@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-14
+
+- 🥽 **Visceral RE8 (Village):** every gun's moving part (slide, bolt, pump) can now be pulled frame by frame in the Enhanced VR Presence window or by hand, with the hand's place and fingers set at key points along the pull and blended between them; and a grip zone's sphere turns see-through while the hand is inside it (pretend headset). [Notes](https://github.com/TefMeister/visceral-re8-vr/blob/main/modding-notes/2026-12-14b-re8-140-part-moves-built-and-measured.md)
+
 ## 2026-12-13
 
 - 🥽 **Ashes 2063:** gas cylinders burst into pieces of their own painted shell and cardboard boxes fall apart in cardboard pieces, all tumbling, bouncing and lying on the floor; the six junk pickups come in three looks each (flat screen). [Notes](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/world/SPRITE_TO_3D.md)
