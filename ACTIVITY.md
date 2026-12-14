@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-14
 
+- 📦 **PCVR Performance Optimizer 0.1.26:** with no AI, it tuned Resident Evil Village's own graphics settings at the size of a Pimax Dream Air from 63 to 84 frames a second, checking in the running game that each change took; it ends with a small window of what changed and what helped most. [Release](https://github.com/TefMeister/pcvr-performance-optimizer/releases/tag/v0.1.26)
 - 📦 **VR helpers:** new downloads of five helper windows, each tested before release: Hand Freeze 6.1, Window View 1.17, Grip Zones 1.9 (now also The Darkness), Holster Zones 1.4 and Animation & Timing 0.6; the toolkit and this page now list the free picture, 3D, rigging and motion tools our models are made with
 - 🥽 **Ashes 2063:** the REGEN, BRUTE and PURGE stims, combat armour, the three pass cards and the three keys in three cube looks each, picked at random in the game (flat screen); the stims swap their model on each one so they stay one item in the inventory bar.
 - 🥽 **Ashes 2063:** shotgun shells, shell boxes, 9mm ammo, fuel canisters, slugs, .308 rounds, ammo packs, armour scrap, leather armour and painkillers in three cube looks each, picked at random in the game (flat screen); every made picture, 3D model, cube model, sound and move now carries an ID that leads back to the picture and its prompt. [IDs](https://github.com/TefMeister/ashes-2063-vr-3d-weapons/blob/main/assets/README.md)

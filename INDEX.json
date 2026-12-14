@@ -218,10 +218,10 @@
       "name": "pcvr-performance-optimizer",
       "visibility": "public",
       "url": "https://github.com/TefMeister/pcvr-performance-optimizer",
-      "purpose": "PCVR Performance Optimizer (formerly The Optimizer): an app that finds the best-looking settings a PC VR game can hold at the headset's rate (72 to 144). You pick the game and the headset (Quest 3, Quest 2, Pimax Dream Air from public specs); an AI agent tours its heaviest spots on a pretend headset, measures and tunes. Packs: Silent Hill 2, The Darkness, Resident Evil Village, Fallout TTW VR (report only). 0.1.16.",
+      "purpose": "PCVR Performance Optimizer (formerly The Optimizer): an app that finds the best-looking settings a PC VR game can hold at the headset's rate (72 to 144). You pick the game and the headset (Quest 3, Quest 2, Pimax Dream Air from public specs); an AI agent tours its heaviest spots on a pretend headset, measures and tunes. Packs: Silent Hill 2, The Darkness, Resident Evil Village, Fallout TTW VR (report only). 0.1.26.",
       "licence": "MIT",
-      "stage": "0.1.2 (2026-12-11, not yet a download; the published one is 0.1.0): the first headset tour's faults fixed (a lowering that buys nothing taken back, a stop that is not a crash retried, a leftover crash reporter closed before a launch, install.ps1 builds first). 0.1.1 (pre-release): 2026-11-22 its first real-headset tour (Silent Hill 2): four live changes, two town spots 66.7/67.7 -> 72.0 a second on average, no late frame, the processor the ceiling. Before: toured end to end on the pretend headset 2026-11-21; 2026-11-22: that game's occasional start crash is UEVR's, not ours (the tour retries it); the real-headset run is next.",
-      "updated": "2026-12-11"
+      "stage": "0.1.26 (2026-12-14, released): with no AI (you at the controls) or with an AI; Resident Evil Village tunes its own Graphics settings (config.ini) and a REFramework reader checks the game really took each change (AA and volumetrics are forced off by the VR mod); no-AI runs at the Pimax Dream Air size 63 -> 84 and 65 -> 90 a second; an end window lists what changed and what helped most. Earlier: 2026-11-22 the first real-headset tour (Silent Hill 2).",
+      "updated": "2026-12-14"
     },
     {
       "name": "skin-checker",
