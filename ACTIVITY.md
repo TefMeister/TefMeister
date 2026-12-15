@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-15
 
+- 🥽 **Ashes 2063:** the Ashes Nomad add-on is installed and runs in VR (checked on the pretend headset: first map up, both eyes drawn); the frame cost of the huge cube enemies is measured, and the reason the Blackwater episode starts on a black screen in VR is narrowed to its first map under OpenGL.
 - 🧱 **Ashes 2063:** the rest of the overnight run finished in the day: every enemy of Afterglow and Hard Reset in three cube looks and every missing gun upgrade in one (167 cube models across the three episodes), with the cube makers fixed on the way so the models face the right way and keep their pictures' colours; all with free local tools, none in the game yet.
 - 🧱 **Ashes 2063:** overnight, with free local tools only, every new Episode 1 enemy (Rippers, Gasbags, the Trash Hag, the Haunt, the Cannibal Master and Warlord, Rad Roaches) became a cube model in three looks, with faces and colours painted from its picture; every enemy and gun upgrade of Afterglow and Hard Reset has its picture picked against the game's own sprites, and loose cubes and holes are now cleaned off every model.
 
