@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-15
+
+- 🧱 **Ashes 2063:** overnight, with free local tools only, every new Episode 1 enemy (Rippers, Gasbags, the Trash Hag, the Haunt, the Cannibal Master and Warlord, Rad Roaches) became a cube model in three looks, with faces and colours painted from its picture; every enemy and gun upgrade of Afterglow and Hard Reset has its picture picked against the game's own sprites, and loose cubes and holes are now cleaned off every model.
+
 ## 2026-12-14
 
 - 📦 **PCVR Performance Optimizer 0.1.26:** with no AI, it tuned Resident Evil Village's own graphics settings at the size of a Pimax Dream Air from 63 to 84 frames a second, checking in the running game that each change took; it ends with a small window of what changed and what helped most. [Release](https://github.com/TefMeister/pcvr-performance-optimizer/releases/tag/v0.1.26)
