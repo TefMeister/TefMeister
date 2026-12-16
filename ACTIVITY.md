@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-16
+
+- 🧱 **Ashes 2063:** every new thing in the Blackwater episode is now a cube model (its enemies, the Hammer's final form, the Wendigo and six guns, 33 models), and the towns' people of every episode, traders, guards, doctors and the rest, 55 of them, made from the game's own pictures with free local tools; none in the game yet.
+
 ## 2026-12-15
 
 - 🥽 **Ashes 2063:** the Ashes Nomad add-on is installed and runs in VR (checked on the pretend headset: first map up, both eyes drawn); the frame cost of the huge cube enemies is measured, and the reason the Blackwater episode starts on a black screen in VR is narrowed to its first map under OpenGL.
