@@ -8,7 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-16
 
-- 🧱 **Ashes 2063:** every new thing in the Blackwater episode is now a cube model (its enemies, the Hammer's final form, the Wendigo and six guns, 33 models), and the towns' people of every episode, traders, guards, doctors and the rest, 55 of them, made from the game's own pictures with free local tools; none in the game yet.
+- 🧱 **Ashes 2063:** every new thing in the Blackwater episode is now a cube model (its enemies, the Hammer's final form, the Wendigo and six guns, 33 models), and the towns' people of every episode, traders, guards, doctors and the rest, 57 of them (the last two, a kneeling welder and a man in his gaming chair, added in the morning, so every sprite of every episode now has its 3D model), made from the game's own pictures with free local tools; none in the game yet.
 
 ## 2026-12-15
 
