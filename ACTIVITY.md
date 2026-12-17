@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-17
 
+- 🏜️ **Mad Max:** found why the world kept vanishing on foot: the game only draws what its own camera sees, and that camera looked down at Max while you look ahead. The mod now tilts the game's camera to wherever your head looks, and the far ground, hills and camp stay put (seen on the pretend headset).
 - 🦴 **Ashes 2063:** the player has a body with bones: a stand-in box figure with 53 bones (fingers included) follows the head and both controllers on the pretend headset, arms, crouch and closing fingers; the engine can now move and stretch single bones as well as turn them.
 
 ## 2026-12-16
