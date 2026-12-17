@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-18
+
+- 🥽 **Silent Hill 2:** two causes found (builds 89 to 91): the double picture sits in the reflections, and the stray frame after climbing over something is measured: the turn offset jumps one frame before the camera turns. The cure for that frame is still to place. [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-18-the-double-picture-is-in-the-reflections-and-the-vault-frame-is-a-one-frame-late-turn.md)
+
 ## 2026-12-17
 
 - 🥽 **Resident Evil Village:** the finger collision shapes can now be seen (pink balls on every finger joint, the palm and the forearm, drawn over the skin) and tuned on sliders, each kind with its own gap; the grip button at a hip or shoulder holster now draws that quick slot's gun; and Enhanced VR Presence got the magazine-in-hand tuning, a list of every hand spot to show and pose, and the hand coming into a grip zone, each proven on the pretend headset (builds 258 to 263). [Notes](https://github.com/TefMeister/visceral-re8-vr/blob/main/modding-notes/2026-12-17b-finger-shapes-holster-draw-app-cde.md)
