@@ -8,6 +8,10 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-17
 
+- 📦 **Lanes 0.137.2:** a fix round: a front-page sentence is never dropped when the work was already uploaded, the free picture makers find their model wherever ComfyUI keeps it, a full-auto run's next window is no longer stopped by its own run, and Menu-o-matiC keeps its pictures out of the code. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.137.2)
+- 🥽 **Condemned 2:** seven of Tefa's asks in one evening (builds 5 to 7, pretend headset): the HUD shrinks onto a fixed 58-degree panel in front of the eyes, any weapon the level has can be given by the game's own script command or picked from a weapon wheel (hold B), the game's own two-handed grip puts the left hand on a long gun while LG is held, the right stick click runs, a two-handed downward swing kicks, and Enhanced VR Presence now knows the game (its fly camera works). [Notes](https://github.com/TefMeister/condemned-2-vr/blob/main/modding-notes/2026-12-17-tefas-seven-asks.md)
+- 🥽 **Visceral RE8 (Village):** every tab of the Enhanced VR Presence window checked on the pretend headset; PLAY SLOW's shot frame fixed, a gun picker added on the Weapon tab and the four weapon holster spots back on the body.
+- 🔧 **Prince of Persia:** the close-up camera build blacks out the game from the title screen on, while the plain game draws: the camera rule takes over in the menus too, so it has to be limited to play.
 - 🏜️ **Mad Max:** found why the world kept vanishing on foot: the game only draws what its own camera sees, and that camera looked down at Max while you look ahead. The mod now tilts the game's camera to wherever your head looks, and the far ground, hills and camp stay put (seen on the pretend headset).
 - 🦴 **Ashes 2063:** the player has a body with bones: a stand-in box figure with 53 bones (fingers included) follows the head and both controllers on the pretend headset, arms, crouch and closing fingers; the engine can now move and stretch single bones as well as turn them.
 
