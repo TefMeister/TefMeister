@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-17
+
+- 🦴 **Ashes 2063:** the engine can now move and stretch single bones of a model as well as turn them (seen in the game on a test finger), and a stand-in player body with 53 bones, fingers included, is built for the first body test.
+
 ## 2026-12-16
 
 - 🧱 **Ashes 2063:** every new thing in the Blackwater episode is now a cube model (its enemies, the Hammer's final form, the Wendigo and six guns, 33 models), and the towns' people of every episode, traders, guards, doctors and the rest, 57 of them (the last two, a kneeling welder and a man in his gaming chair, added in the morning, so every sprite of every episode now has its 3D model), made from the game's own pictures with free local tools; none in the game yet.
