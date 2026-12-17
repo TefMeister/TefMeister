@@ -8,7 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-17
 
-- 🦴 **Ashes 2063:** the engine can now move and stretch single bones of a model as well as turn them (seen in the game on a test finger), and a stand-in player body with 53 bones, fingers included, is built for the first body test.
+- 🦴 **Ashes 2063:** the player has a body with bones: a stand-in box figure with 53 bones (fingers included) follows the head and both controllers on the pretend headset, arms, crouch and closing fingers; the engine can now move and stretch single bones as well as turn them.
 
 ## 2026-12-16
 
