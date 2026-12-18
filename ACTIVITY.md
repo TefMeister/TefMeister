@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-19
+
+- 🥽 **Silent Hill 2:** the right eye's colour mess can now be seen and brought up on demand by the mod's own eye picture on the real headset; it needs a menu screen up in the first minutes after the game's start, and the cause is narrowed to the full reflections' later steps. [Repo](https://github.com/TefMeister/silent-hill-2-remake-vr)
+
 ## 2026-12-18
 
 - 🥽 **Silent Hill 2:** the double picture's hunt moved on: the reflections' blend step was read in the game's program and is the stock engine's own, Epic lists the fault as an open engine bug, and build 100 carries a probe that reads what that step is handed for each eye. [Repo](https://github.com/TefMeister/silent-hill-2-remake-vr)
