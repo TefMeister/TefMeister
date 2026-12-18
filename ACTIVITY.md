@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-18
 
+- 🥽 **Silent Hill 2:** the double picture's hunt moved on: the reflections' blend step was read in the game's program and is the stock engine's own, Epic lists the fault as an open engine bug, and build 100 carries a probe that reads what that step is handed for each eye. [Repo](https://github.com/TefMeister/silent-hill-2-remake-vr)
 - 🥽 **Silent Hill 2:** the double picture narrowed to a size fault in the right eye's reflections; build 98 uses simple reflections by default and plays clean on the headset; the stray frame after a vault is gone. [Repo](https://github.com/TefMeister/silent-hill-2-remake-vr)
 - 🥽 **Resident Evil Village:** the Enhanced VR Presence app's own face: the robot's hand follows the camera, any weapon in hand (the knife too) is tuned on six sliders, and a new free font with tidier buttons (robot-tested, not yet worn). [Repo](https://github.com/TefMeister/visceral-re8-vr)
 - 📦 **Lanes 0.137.3:** a fix round: on a PC that already has Rust, Rust now updates itself, hidden, through its own updater, instead of the installer that once sat stuck for 16 minutes. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.137.3)
