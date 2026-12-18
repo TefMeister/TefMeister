@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-18
 
+- 🥽 **Resident Evil Village:** the Enhanced VR Presence app's own face: the robot's hand follows the camera, any weapon in hand (the knife too) is tuned on six sliders, and a new free font with tidier buttons (robot-tested, not yet worn). [Repo](https://github.com/TefMeister/visceral-re8-vr)
 - 📦 **Lanes 0.137.3:** a fix round: on a PC that already has Rust, Rust now updates itself, hidden, through its own updater, instead of the installer that once sat stuck for 16 minutes. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.137.3)
 - 🥽 **Resident Evil Village:** zone spheres as many as you need on the hands (the other hand bumps into them), stretched grip zones, a colour picker, and one mouse layout for the whole Enhanced VR Presence app (build 266, proven by robot on the pretend headset). [Notes](https://github.com/TefMeister/visceral-re8-vr/blob/main/modding-notes/2026-12-18-zone-spheres-stretched-zones-colours-mouse-layout.md)
 - 🥽 **Silent Hill 2:** two causes found (builds 89 to 91): the double picture sits in the reflections, and the stray frame after climbing over something is measured: the turn offset jumps one frame before the camera turns. The cure for that frame is still to place. [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-18-the-double-picture-is-in-the-reflections-and-the-vault-frame-is-a-one-frame-late-turn.md)
