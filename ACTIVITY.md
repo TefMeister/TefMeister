@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-20
+
+- 🥽 **Resident Evil Village:** Tefa wore build 279: shells go into the M1897 by hand and the triggers move with the finger, both working; the left hand on the LEMI's slide and on the shell is tuned by hand next. [Notes](https://github.com/TefMeister/visceral-re8-vr/blob/main/modding-notes/2026-12-19-lemi-gun-shapes-wrap-rack-release.md)
+
 ## 2026-12-19
 
 - 🥽 **Silent Hill 2:** cutscenes can now start from the last moment of play: the street freezes into a world you can look around in, then fades to the scene (proven on the pretend headset, not yet worn).
