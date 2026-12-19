@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-19
 
+- 🥽 **Silent Hill 2:** the right eye's paused colour mess with full reflections is cured on the real headset (build 114): the noise and a faint ghost came from four reflection pictures the engine never wipes; wiped at their making, the paused right eye stayed clean at 14 of 14 pauses over 6 starts, at about 0.1 ms a frame.
 - 🥽 **Silent Hill 2:** the right eye's paused colour mess with full reflections is traced, by reading the game's program, to a picture the engine never wipes: the reflections' smoothing filter hands it back with old leftovers outside the reflecting patches. Build 113 carries a wipe to try on the headset. [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-19g-the-smoothing-filter-hands-back-a-picture-the-engine-never-wipes-a-wipe-switch-b113.md)
 - 🥽 **Silent Hill 2:** build 112 on the real headset: none of the engine's readers of the kept pictures draws what is left of the right eye's colour mess; the reflections' smoothing filter spreads the whole of it, with a faint wrong-size second picture underneath. [Repo](https://github.com/TefMeister/silent-hill-2-remake-vr)
 - 🥽 **Silent Hill 2:** build 111 measured the right eye's colour mess: two-thirds of it is the reflections reading the picture kept from the frame before, the same pictures paused and in play; one more reader is left to name. [Repo](https://github.com/TefMeister/silent-hill-2-remake-vr)
