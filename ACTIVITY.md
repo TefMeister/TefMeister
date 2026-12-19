@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-19
 
+- 🥽 **Silent Hill 2:** a cutscene's end found and covered: the game keeps the flat picture until the scene's last frame, 25 s after giving James's camera back; build 118 reads the scene's own clock, goes black 1.5 s before its last frame and comes back in VR, and the right eye's fix is always on.
 - 🥽 **Silent Hill 2:** the flat 2D seconds after a cutscene found: the game keeps saying "cutscene" for 25 s after giving James the view back; build 116 switches back to VR half a second after the view returns, and the right eye's fix is now always on.
 - 🥽 **Silent Hill 2:** the right eye's paused colour mess with full reflections is cured on the real headset (build 114): the noise and a faint ghost came from four reflection pictures the engine never wipes; wiped at their making, the paused right eye stayed clean at 14 of 14 pauses over 6 starts, at about 0.1 ms a frame.
 - 🥽 **Silent Hill 2:** the right eye's paused colour mess with full reflections is traced, by reading the game's program, to a picture the engine never wipes: the reflections' smoothing filter hands it back with old leftovers outside the reflecting patches. Build 113 carries a wipe to try on the headset. [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-19g-the-smoothing-filter-hands-back-a-picture-the-engine-never-wipes-a-wipe-switch-b113.md)
