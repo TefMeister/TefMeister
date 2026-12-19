@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-19
 
+- 🥽 **Silent Hill 2:** build 112 on the real headset: none of the engine's readers of the kept pictures draws what is left of the right eye's colour mess; the reflections' smoothing filter spreads the whole of it, with a faint wrong-size second picture underneath. [Repo](https://github.com/TefMeister/silent-hill-2-remake-vr)
 - 🥽 **Silent Hill 2:** build 111 measured the right eye's colour mess: two-thirds of it is the reflections reading the picture kept from the frame before, the same pictures paused and in play; one more reader is left to name. [Repo](https://github.com/TefMeister/silent-hill-2-remake-vr)
 - 🥽 **Silent Hill 2:** the right eye's colour mess is narrowed to one misread picture kept from the frame before; the pause is confirmed as its trigger and four of our own helpers are cleared. [Repo](https://github.com/TefMeister/silent-hill-2-remake-vr)
 - 🥽 **Silent Hill 2:** the right eye's colour mess can now be seen and brought up on demand by the mod's own eye picture on the real headset; it needs a menu screen up in the first minutes after the game's start, and the cause is narrowed to the full reflections' later steps. [Repo](https://github.com/TefMeister/silent-hill-2-remake-vr)
