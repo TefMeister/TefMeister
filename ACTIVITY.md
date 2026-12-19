@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-19
 
+- 🥽 **Silent Hill 2:** cutscenes can now start from the last moment of play: the street freezes into a world you can look around in, then fades to the scene (proven on the pretend headset, not yet worn).
 - 🥽 **Resident Evil Village:** shells now go into the M1897 by hand: take one at the hip pouch, bring it under the receiver and it slides in with the thumb behind it, one round added; the guns' triggers move with the trigger finger (proven by the robot, not yet worn).
 - 🥽 **Silent Hill 2:** cutscenes now start on their very first frame: the picture waits in black on it, then fades in and plays; and a hidden stand-in shows up in the puddles' reflections without being seen, the way in for the missing power lines.
 - 🥽 **Resident Evil Village:** the LEMI got its own collision shape, fitted to the gun's real surface to within a millimetre, and Ethan's left fingers now close onto the slide and stay on the metal through the whole rack, then ease open on letting go (proven by the robot, not yet worn).
