@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-19
 
+- 🥽 **Silent Hill 2:** cutscenes now start on their very first frame: the picture waits in black on it, then fades in and plays; and a hidden stand-in shows up in the puddles' reflections without being seen, the way in for the missing power lines.
 - 🥽 **Resident Evil Village:** the LEMI got its own collision shape, fitted to the gun's real surface to within a millimetre, and Ethan's left fingers now close onto the slide and stay on the metal through the whole rack, then ease open on letting go (proven by the robot, not yet worn).
 - 🥽 **Silent Hill 2:** Tefa wore build 118: the right eye's colour mess with full reflections is gone ("clean, this is amazing").
 - 🥽 **Silent Hill 2:** a cutscene's end found and covered: the game keeps the flat picture until the scene's last frame, 25 s after giving James's camera back; build 118 reads the scene's own clock, goes black 1.5 s before its last frame and comes back in VR, and the right eye's fix is always on.
