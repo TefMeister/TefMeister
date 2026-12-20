@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-21
+
+- 🥽 **Silent Hill 2:** worn by Tefa: vaults, climbs, squeezes and crawls play in James's own body with your hands back the moment you get control ("really good now"), menus stay put in the room, doors open by hand (builds 132-137).
+
 ## 2026-12-20
 
 - 🥽 **Silent Hill 2:** vaults and climbs now happen in James's own body: his real arms and body show during the move and the VR arms step aside (build 131), and menus stay put in the room instead of following your head; built, waiting for Tefa to wear it. [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-20g-ms-b131-vaults-in-jamess-own-body-menus-stay-put.md)
