@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-20
 
+- 🥽 **Resident Evil Village:** the gun's collision shapes now stay on the gun when it moves (they lagged one frame; proven on the pretend headset, build 280), the left hand's clipping into the LEMI's slide measured and explained, and the Enhanced VR Presence window fits a 16:9 screen without sideways scrolling. [Notes](https://github.com/TefMeister/visceral-re8-vr/blob/main/modding-notes/2026-12-20-shapes-on-the-same-frame-why-the-robot-missed-the-rack.md)
 - 🥽 **Silent Hill 2:** the dim box after cutscenes found and removed (it was the game's own fade sheet, drawn as a floating box in VR; build 125), and the cutscene start now keeps your eye exactly where it was (tested on the pretend headset). [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-20b-b124-on-the-pretend-headset-eye-held-end-black-holds-the-dim-box-is-the-games-fade-panel-b125.md)
 - 🥽 **Resident Evil Village:** Tefa wore build 279: shells go into the M1897 by hand and the triggers move with the finger, both working; the left hand on the LEMI's slide and on the shell is tuned by hand next. [Notes](https://github.com/TefMeister/visceral-re8-vr/blob/main/modding-notes/2026-12-19-lemi-gun-shapes-wrap-rack-release.md)
 
