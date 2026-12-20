@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-20
 
+- 🥽 **Silent Hill 2:** vaults and climbs now happen in James's own body: his real arms and body show during the move and the VR arms step aside (build 131), and menus stay put in the room instead of following your head; built, waiting for Tefa to wear it. [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-20g-ms-b131-vaults-in-jamess-own-body-menus-stay-put.md)
 - 🥽 **Silent Hill 2:** doors now open when you push them with your hand: only the door you touch moves, a slow push nudges it and a fast one throws it open (build 128, proven on the pretend headset with the robot hands); ray tracing is kept off from the start, and the 'controller disconnected' box stayed away for a 30-minute run. [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-20f-lm-b128-unattended-the-door-push-works-ray-tracing-off-the-packs-stand-downs-reach-it.md)
 
 - 🥽 **Resident Evil Village:** the left hand racking the LEMI's slide rebuilt from real photos of shooters: an overhand claw over the slide's rear, fingers hooked down the far side, a grip that tightens as the slide comes back; on the pretend headset every finger now rests on the metal instead of 1-2 cm inside it (build 281). [Notes](https://github.com/TefMeister/visceral-re8-vr/blob/main/modding-notes/2026-12-20b-lemi-rack-claw-from-real-references.md)
