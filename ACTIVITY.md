@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-21
 
+- 🥽 **Silent Hill 2:** hidden bars along every power line in town, made from the game's own wire shapes (about 2,000 wires), so the puddles' simple reflections can show the lines; on the pretend headset they lie exactly along the real wires (build 138), waiting for Tefa to wear it. [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-21-the-power-line-bars-built-from-the-games-own-wire-meshes-b138.md)
 - 🥽 **Resident Evil Village:** eight fixes checked working by the robot on the pretend headset: the tuning app's game menus button, its zone rows, switches and undo, slow-motion shots, and a test start that can no longer land on New Game; one more fixed on the way (build 284).
 - 📦 **Lanes 0.137.4 and 0.137.5:** bones and moves for your models as a fifth free local maker (a made model gets its bones by itself, then walks, runs or punches from 2,548 recorded human moves, all on your own graphics card), a fully ticked headset row now closes, and a build saved under a feature name in other letters lands in the right folder. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.137.5)
 - 🥽 **Silent Hill 2:** worn by Tefa: vaults, climbs, squeezes and crawls play in James's own body with your hands back the moment you get control ("really good now"), menus stay put in the room, doors open by hand (builds 132-137).
