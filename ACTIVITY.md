@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-21
 
+- 🥽 **Silent Hill 2:** the 'controller disconnected' box no longer pauses the game in VR: Tefa, playing build 139 on the real headset, has not seen it at all any more (the cure went in with build 126).
 - 📦 **Lanes 0.137.6:** a fix round: Gold Digger no longer blocks itself on a second run, our apps installed from their own download now say which version they are, a fix still waiting for its test is no longer closed just because nothing went wrong, and the Workshop always gets the newest runner. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.137.6)
 - 🥽 **Silent Hill 2:** the power lines now show in the puddles: the hidden bars made thin and even, thinner with distance so far wires do not blur into one, tuned live with Tefa on the monitor until "this looks great"; the road's reflections shimmer less than the game's own (build 139). Next the real headset. [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-21-the-power-line-bars-built-from-the-games-own-wire-meshes-b138.md)
 - 🥽 **Silent Hill 2:** hidden bars along every power line in town, made from the game's own wire shapes (about 2,000 wires), so the puddles' simple reflections can show the lines; on the pretend headset they lie exactly along the real wires (build 138), waiting for Tefa to wear it. [Notes](https://github.com/TefMeister/silent-hill-2-remake-vr/blob/main/modding-notes/2026-12-21-the-power-line-bars-built-from-the-games-own-wire-meshes-b138.md)
