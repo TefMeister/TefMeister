@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-22
 
+- 🥽 **The Darkness:** the Enhanced VR Presence window can now play the pistol's slide and magazine frame by frame with the hand keyed along them, proven on the pretend headset (19 of 19 checks, port b088)
 - 🥽 **Silent Hill 2:** the Enhanced VR Presence window, our hand and body tuning app, now talks to the game: it names the gun in hand, tunes the arms and the body spots while the game runs, and its fly camera looks at James from outside while he stands still (pretend headset, build 166)
 - 🥽 **It never gets old:** the newest VR mod version, NV Destruction and Titans of The New West start and play together on the test bench; the core rules' first live checks are done
 - 🥽 **Silent Hill 2:** every gun reloads by hand in a robot-played round (pistol magazine and slide, shotgun shells and pump, rifle rounds and bolt); the pump and bolt are owed after each shot again, and the arms can be hung from shoulders under the headset, measured to put both hands in reach (builds 156-162).
