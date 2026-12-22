@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-22
 
+- 🥽 **Silent Hill 2:** the power lines now have their own drawing step inside the game's reflections: they are painted into the reflection's rays, so the puddles show them without ray tracing, running on the real headset at about half a millisecond a frame (builds 140-150).
 - 🥽 **Resident Evil Village:** new in the Enhanced VR Presence window: a Spheres tab for named collision spheres on the hands, the body, the gun and fixed in the world; each hand stops at them (checked with the robot on the pretend headset), and controller rumble is back (builds 286-289).
 
 ## 2026-12-21
