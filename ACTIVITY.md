@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-22
+
+- 🥽 **Resident Evil Village:** new in the Enhanced VR Presence window: a Spheres tab for named collision spheres on the hands, the body, the gun and fixed in the world; each hand stops at them (checked with the robot on the pretend headset), and controller rumble is back (builds 286-289).
+
 ## 2026-12-21
 
 - 🥽 **Resident Evil Village:** the left hand now takes the magazine where you see it: the grab spots follow the palm as it is drawn, not the controller, which sits a few centimetres off; the robot took the magazine that way on the pretend headset (build 285).
