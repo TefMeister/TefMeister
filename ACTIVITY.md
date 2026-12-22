@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-22
 
+- 🥽 **Visceral RE8 (Village):** the right hand now works the bolt-action rifle's bolt while the left hand carries the rifle, proven by the robot on the pretend headset (build 303)
 - 🥽 **It never gets old:** the core rules ran in the game for the first time: all seven work for the player on the desk, and one was fixed on the way
 - 🥽 **The Darkness:** every campaign gun can now be put in the hand and passes its checks: two-handed aim on all six long guns including the SMG, and each gun's handle and magazine take the hand (pretend headset, ports b089 to b091)
 - 🥽 **Resident Evil Village:** the rifle's bolt lifts before its pull, the spent case leaves when the pump or bolt is worked, and a dropped magazine now lies on the floor; every magazine gun took a fresh magazine from the pouch by the robot's hand (pretend headset, builds 295 and 296)
