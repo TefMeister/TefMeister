@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-23
+
+- 🥽 **It never gets old:** armor as extra health is built: a hit wears down the worn armor before it touches health, for everyone; its first start on the desk is next
+
 ## 2026-12-22
 
 - 🥽 **Silent Hill 2:** the new revolver, built from 3D model files, shows in James's hand on the simulated headset with moving parts, its own ammo and a short-press / long-press holster; all eight checks pass, also on a save without the pistol
