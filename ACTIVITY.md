@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-22
 
+- 🥽 **The Darkness:** every campaign gun can now be put in the hand and passes its checks: two-handed aim on all six long guns including the SMG, and each gun's handle and magazine take the hand (pretend headset, ports b089 to b091)
 - 🥽 **Resident Evil Village:** the rifle's bolt lifts before its pull, the spent case leaves when the pump or bolt is worked, and a dropped magazine now lies on the floor; every magazine gun took a fresh magazine from the pouch by the robot's hand (pretend headset, builds 295 and 296)
 - 🥽 **The Darkness:** two-handed holding measured on every long gun: both rifles and both shotguns take the left hand on their own front grip and aim from both hands (pretend headset)
 - 🥽 **The Darkness:** the Enhanced VR Presence window can now play the pistol's slide and magazine frame by frame with the hand keyed along them, proven on the pretend headset (19 of 19 checks, port b088)
