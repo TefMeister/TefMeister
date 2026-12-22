@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-22
 
+- 🥽 **It never gets old:** the newest VR mod version, NV Destruction and Titans of The New West start and play together on the test bench; the core rules' first live checks are done
 - 🥽 **Silent Hill 2:** every gun reloads by hand in a robot-played round (pistol magazine and slide, shotgun shells and pump, rifle rounds and bolt); the pump and bolt are owed after each shot again, and the arms can be hung from shoulders under the headset, measured to put both hands in reach (builds 156-162).
 - 🥽 **It never gets old:** the list's core rules are started: every skill book (436) and every permanent SPECIAL point in the game counted, as the base for a character that starts at 1 and can only be maxed by finding everything.
 - 🥽 **Silent Hill 2:** thin power lines now show in the mirror-like puddles in both eyes (a second drawing step after the game's own smoothing); the one-eye ghost on shop glass traced to the glass's own reflection light being kept once per eye, with a switchable cure; the desk-bound headset can be aimed by script (builds 151-155).
