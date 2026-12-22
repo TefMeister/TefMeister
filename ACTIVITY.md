@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-22
 
+- 🥽 **Ashes 2063:** Enhanced VR Presence, zone spheres, a right-hip weapon swap and the left hand's hold on every weapon are built into our engine and run on the pretend headset; none of it is worn yet
 - 🥽 **It never gets old:** the core rules' third build ran on the desk: two faults fixed, and the skill ceilings, the carried points and the bobblehead overflow now work on the test save
 - 🥽 **Visceral RE8 (Village):** a pump gun now keeps its pump shut after a shot until it is pumped by hand, and the long guns' grab zones sit on their parts, proven by the robot on the pretend headset
 - 🥽 **Silent Hill 2:** a fourth gun can be added to the game: a stand-in revolver was put in the hand, shot an enemy, was reloaded round by round, holstered at the chest and picked up from the world, all on the pretend headset (build 171)
