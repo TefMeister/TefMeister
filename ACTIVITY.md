@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-23
 
+- 📦 **Lanes 0.138.0:** where a game stands is written once and shows in both places: the sentence on the front page is now also copied onto the game's own page (15 pages brought up to date with it), and Out of Date names a game page that tells an old story. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.138.0)
 - 🥽 **Ashes 2063:** all fourteen Episode 1 weapons are remade as cube models, each one drawn from the game's own small picture first; the sawed-off breaks open with two brass shells inside, and ten of the fourteen are lighter than the ones before them
 - 🥽 **It never gets old:** our own rules code was read through before the newest rules' first start: nine findings, none of them a crash; the biggest is that most helmets would have protected nothing
 - 🥽 **Ashes 2063:** a long gun held in one hand now sprays, a gun reloads only with both hands on it, and a click of the left stick runs: all proven on the pretend headset with the game's own shotgun and pistol
