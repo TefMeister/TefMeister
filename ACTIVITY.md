@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-23
 
+- 🥽 **It never gets old:** every skill now has exactly 32 books to find, whichever way the story is played, counted from the game's files on all eight routes; the tougher armor, creatures and robots are switched on in the test setup
 - 🥽 **Silent Hill 2:** build 177: the sawn-off has its lever and its own shells, and a third new gun, a tommy gun with a held trigger and a magazine swapped by hand, works on the simulated headset
 - 🥽 **It never gets old:** every armor now gets its own toughness worked out by our add-on, and robots shrug off everything but energy weapons: built, and checked without the game over all 664 armors
 - 🔧 **Enhanced VR Presence:** our hand, gun and body tuning window is now a public repo, work in progress and built from source for now. [Repo](https://github.com/TefMeister/enhanced-vr-presence)
