@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-23
 
+- 🔧 **Enhanced VR Presence:** our hand, gun and body tuning window is now a public repo, work in progress and built from source for now. [Repo](https://github.com/TefMeister/enhanced-vr-presence)
 - 🥽 **Silent Hill 2:** build 175: drawing a new gun no longer stutters (115 ms down to under 1 ms on the real headset), and a second new gun, a sawn-off, is held, fired and holstered on the simulated headset
 - 🥽 **It never gets old:** armor as extra health is built: a hit wears down the worn armor before it touches health, for everyone; its first start on the desk is next
 

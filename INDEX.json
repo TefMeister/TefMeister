@@ -215,6 +215,13 @@
       "stage_latest": "2026-11-24: worn in Village with the LEMI: HOLD A FRAME and the arrows step the magazine on its way out; numbered movement boxes. Earlier: 2026-11-14: ran in the real game for the first time (Resident Evil Village, on the OpenXR Simulator): hold, frame step and keys reach the mod live. Not worn."
     },
     {
+      "name": "enhanced-vr-presence",
+      "visibility": "public",
+      "url": "https://github.com/TefMeister/enhanced-vr-presence",
+      "purpose": "One desktop window for the fine work on a flat-to-VR mod: a fly camera round the hands and the gun, hands placed by the window, moves stepped frame by frame on a slider; growing into the one app for the poser family (one tab per helper), the same on the desktop and in the headset through Window View.",
+      "stage_latest": "2026-12-23: made a public repo (Tefa); whole history checked clean by the privacy guard first. Work in progress: it reaches Resident Evil Village, The Darkness, Silent Hill 2, Condemned 2 and Ashes 2063, mostly proven on the pretend headset. No download yet."
+    },
+    {
       "name": "pcvr-performance-optimizer",
       "visibility": "public",
       "url": "https://github.com/TefMeister/pcvr-performance-optimizer",
