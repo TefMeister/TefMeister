@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-23
 
+- 🥽 **Ashes 2063:** a long gun held in one hand now sprays, a gun reloads only with both hands on it, and a click of the left stick runs: all proven on the pretend headset with the game's own shotgun and pistol
 - 🥽 **It never gets old:** the traits, the perk Educated, the chems and a starter kit on leaving Vault 101 are rebuilt around the new start from zero: built, and checked without the game
 - 🥽 **Resident Evil Village:** a shell or magazine in the hand now stays there when the arm stretches, so the pump shotgun takes its shell at arm's length; the spare and dropped magazines show for every gun, also after loading a save (pretend headset, b309).
 - 🥽 **The Darkness:** pulling a gun's slide, handle or pump now moves that part of the gun itself, on eight guns, fingers blend from pose to pose along the pull, and a rifle shot empty reloads again instead of staying dead (pretend headset, ports b092 to b095)
