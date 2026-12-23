@@ -436,7 +436,7 @@
       "developer": "Visceral Games",
       "engine": "EA RenderWare Studio framework, custom renderer",
       "renderer": "Direct3D 9",
-      "stage": "Paused 2026-09-23: chortdev's Dead Space trilogy VR mod is actively developed, with Dead Space 2 planned for about mid-2027 [reported]",
+      "stage": "Paused 2026-09-23: a VR mod is out, chortdev's DeadSpace2VR, 0.3.0 (2026-11-12) [reported]",
       "engine_note": "Lineage corrected 2026-09-14: recorded as 'Visceral's own in-house engine' until the binary's exported symbols showed the RWS/rw namespaces and embedded RenderWare SDK documentation. Confirmed at framework level, open at renderer level. Links this project to manhunt-2003-vr, also RenderWare."
     },
     {
