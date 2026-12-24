@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-24
+
+- 📦 **Lanes 0.138.1:** a fix round, 24 faults: many Claude windows can save at the same time without tripping over each other, time limits hold, the PC keeps enough memory free while pictures and 3D models are made, and the slowest part of the end-of-session check takes about 15 seconds instead of 60. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.138.1)
+
 ## 2026-12-23
 
 - 🥽 **Ashes 2063:** the Scavenger, the player's own character, has a body: jacket closed to the jaw, hood and backpack behind, boots, both gloved hands, built in 3D from his new pictures and set on the bones that will follow the player
