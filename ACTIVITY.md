@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-25
+
+- 🥽 **Resident Evil Village:** no round is lost or mixed up any more during a reload, a bomb drawn from the hip stays in the hand instead of going off, holsters stand still while a menu is open, and the menu button works with a gamepad connected: found and cured by the robot's hands in one night (pretend headset, build 310)
+
 ## 2026-12-24
 
 - 🥽 **The Darkness:** dark parts of menus, films and the journal are real black again instead of purple or brown, and the water's reflections no longer stand too far to the side and slide when the view turns: both causes found and cured (pretend headset, port b098)
