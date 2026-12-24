@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-24
 
+- 🥽 **Ashes 2063:** the Scavenger, the player's own character, was worn in a real headset with all fourteen remade Episode 1 guns in both hands: it looked great and was really immersive. The project is paused there for now
 - 🥽 **Ashes 2063:** the Scavenger holds all fourteen new Episode 1 weapons with both hands, and his hands play all eleven reloads with the magazines, shells and bolts moving along; the weapons ran on the flat screen first, the hands on the pretend headset, and the first real wear is next
 - 🥽 **Prototype:** the Quest controllers now play the game, from the title screen into the street and back out, and the view stays put when the game swings its camera in a fight; his hands stay with the controllers while he runs and climbs.
 - 🥽 **Resident Evil Village:** every reload test (ten magazines, nine racks, two pumps, the rifle's bolt) passes on the real headset too, worked by the robot's hands with nobody wearing it
