@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-24
 
+- 🥽 **Ashes 2063:** the Scavenger holds all fourteen new Episode 1 weapons with both hands, and his hands play all eleven reloads with the magazines, shells and bolts moving along; the weapons ran on the flat screen first, the hands on the pretend headset, and the first real wear is next
 - 🥽 **Prototype:** the Quest controllers now play the game, from the title screen into the street and back out, and the view stays put when the game swings its camera in a fight
 - 🥽 **Resident Evil Village:** every reload test (ten magazines, nine racks, two pumps, the rifle's bolt) passes on the real headset too, worked by the robot's hands with nobody wearing it
 - 🥽 **Silent Hill 2:** the guns worked by hand pass on the real headset with the robot's hands, and an idea from LTSharpe's Oblivion Remastered Performance Fix was measured there: explained, but no gain for this game, so it stays off
