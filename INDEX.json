@@ -574,8 +574,8 @@
       "developer": "Bloober Team (published by Konami); remake of Team Silent’s 2001 original",
       "engine": "Unreal Engine 5.1.1",
       "renderer": "DirectX 12 [reported]",
-      "stage": "2026-12-23 15:38 (b179, pretend headset): three new guns (revolver, lever-action sawn-off, tommy gun) run on the robot, now held in two hands, the tommy gun's bolt by hand, each swapped for another, steadied like the game's guns. Cured: the game stuck in its reload state after its shotgun's or rifle's shot (it refused every draw), the rifle left crooked, shots inside the inventory. A gun part can wear its own picture file. Stand-in models; not worn yet.",
-      "updated": "2026-12-23"
+      "stage": "2026-12-24 (b179, now also on the real headset, robot hands): three new guns (revolver, lever-action sawn-off, tommy gun) run on the robot, now held in two hands, the tommy gun's bolt by hand, each swapped for another, steadied like the game's guns. Cured: the game stuck in its reload state after its shotgun's or rifle's shot (it refused every draw), the rifle left crooked, shots inside the inventory. A gun part can wear its own picture file. Stand-in models; not worn yet.",
+      "updated": "2026-12-24"
     },
     {
       "repo": "the-darkness-vr",
