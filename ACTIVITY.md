@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-25
 
+- 📦 **Lanes 0.139.0:** the test list before shipping: every mod keeps one list of everything that was changed, what right looks like, how to try to break it and who has seen it work, and it is gone down before any upload; eleven of our own mods got theirs the same night. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.139.0)
 - 🥽 **Resident Evil Village:** no round is lost or mixed up any more during a reload, a bomb drawn from the hip stays in the hand instead of going off, holsters stand still while a menu is open, and the menu button works with a gamepad connected: found and cured by the robot's hands in one night (pretend headset, build 310)
 
 ## 2026-12-24
