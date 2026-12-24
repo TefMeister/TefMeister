@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-24
 
+- 🥽 **Ashes 2063:** all fourteen Episode 1 weapons and the Scavenger now also exist in bigger cubes of mixed sizes, a second set to choose from, and the jackhammer is remade so that its piston fills the gap at full strike; seen in pictures, not in the game yet
 - 📦 **Lanes 0.138.1:** a fix round, 24 faults: many Claude windows can save at the same time without tripping over each other, time limits hold, the PC keeps enough memory free while pictures and 3D models are made, and the slowest part of the end-of-session check takes about 15 seconds instead of 60. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.138.1)
 
 ## 2026-12-23
