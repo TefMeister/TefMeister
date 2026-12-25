@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-25
 
+- 🥽 **Silent Hill 2:** two causes found by reading the game's own files and ten crash records: the crash in the opening cutscene is a check the game itself forgets, and the power lines in town sway by a movement built into their own material
 - 📦 **Lanes 0.141.2:** a fix round of 30 faults, most of them found by a Claude that read Lanes as a stranger: a yes to a download must really have been typed by you, "could not look" is never taken for "all clear", passwords are blanked in the logs it keeps, and the live connection to a game takes no orders from web pages. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.141.2)
 - 📦 **VR Bench 0.1.3:** the left X and Y buttons also reach the game on a real headset whose controllers are asleep. [Release](https://github.com/TefMeister/vr-bench/releases/tag/v0.1.3)
 - 🥽 **Silent Hill 2:** the three new guns no longer crash the game at a dodge, turn invisible after the save menu or lose their ammo counter after a death: all three causes found and cured, a gun that drew itself is explained and cured too, and a test gun wears real steel and wood; 14 minutes of everything by the robot's hands without a crash (pretend headset, build 195)
