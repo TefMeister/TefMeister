@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-25
 
+- 🥽 **Resident Evil Village:** eight drawn weapon cards with their live ammo open round the hand on a held B, a longer grip at a holster draws a second weapon, the med drink and the journal sit at the back, and the last three guns are opened and loaded by hand (pretend headset, build 317). The crash at every close is cured too: it was our own closing script
 - 🥽 **Silent Hill 2:** two causes found by reading the game's own files and ten crash records: the crash in the opening cutscene is a check the game itself forgets, and the power lines in town sway by a movement built into their own material
 - 📦 **Lanes 0.141.3:** a fix round, mostly faults found during the monthly tool check: an install that waits for your Yes click is never cut in half, the tool check says so when it could not look at something, a busy Windows catalogue no longer makes a real program look fake, and updates are now checked by really starting every helper. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.141.3)
 - 📦 **Lanes 0.141.2:** a fix round of 30 faults, most of them found by a Claude that read Lanes as a stranger: a yes to a download must really have been typed by you, "could not look" is never taken for "all clear", passwords are blanked in the logs it keeps, and the live connection to a game takes no orders from web pages. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.141.2)
