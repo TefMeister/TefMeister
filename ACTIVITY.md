@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-26
 
+- 🥽 **Silent Hill 2:** the cheap switches of the Oblivion Remastered performance fix were run on the real headset too: none makes a frame faster, and the car park itself runs about 2 ms a frame too slow for the Quest
 - 🔧 **Enhanced VR Presence:** every control of the app was tested one by one against Resident Evil Village on the pretend headset: 276 checks pass, 3 fail and are open, 25 wait for Tefa's eyes; over a dozen faults found on the way are fixed, and the test list, a gun-by-zone table and the collision measurements are in its docs
 - 🥽 **Resident Evil Village:** every gun's grip zones proven by the robot's own hand, from outside in, with the Enhanced VR Presence app driven control by control against build 317 (pretend headset)
 - 🥽 **The Darkness:** the ten holster slots and the gun wheel on B passed their run on the pretend headset; the run also showed why a pistol could go missing from the wheel (the game takes another pistol as a hidden left-hand gun), and that is fixed: the hidden gun is now always one of the same kind. Installed as port b105, not yet worn. A frame-rate idea (moving memory uploads in front of the draws) was measured and dropped: it made things a tenth slower.
