@@ -585,7 +585,7 @@
       "engine": "Starbreeze in-house (Riddick lineage)",
       "renderer": "Direct3D 12 via ReXGlue (Xenos GPU emulation)",
       "injection": "our own static recompilation of the Xbox 360 release - there has never been a PC version",
-      "stage": "2026-12-26 (port b105, installed, checked on the pretend headset, not yet worn): ten holster slots, any gun carried in any of them, the gun wheel on B, and every pistol stays on the wheel (the game's hidden left-hand gun is always one of the same kind now); the frame-rate idea of moving memory uploads in front of the draws was measured and dropped",
+      "stage": "2026-12-26 (port b108, installed, checked on the pretend headset, not yet worn): every gun reloads by hand (ammunition from the left hip, loaded into the gun, a rack after running dry); ten holster slots, any gun carried in any of them, the gun wheel on B, and every pistol stays on the wheel",
       "updated": "2026-12-26"
     },
     {

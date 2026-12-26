@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-26
 
+- 🥽 **The Darkness:** port b108: every gun in the game can be reloaded by hand (ammunition from the left hip, loaded into the gun, a rack after running dry); checked on the pretend headset, not worn yet
 - 🥽 **Resident Evil Village:** build 318: on a pistol the left hand holds the magazine while one is in, and takes the gun in two hands while none is; checked by the robot on the pretend headset, not worn yet
 - 🥽 **Silent Hill 2:** the slow frame at the lookout car park was measured on the real headset: outdoors the graphics card is the limit, and a coarser fog grid brings the town streets to full pace
 - 🥽 **Silent Hill 2:** the cheap switches of the Oblivion Remastered performance fix were run on the real headset too: none makes a frame faster, and the car park itself runs about 2 ms a frame too slow for the Quest
