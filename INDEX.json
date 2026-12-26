@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "about": {
     "purpose": "Machine-readable index of this GitHub account. Written for AI assistants (any vendor) and for people arriving cold, so neither has to infer the layout from repo names.",
     "account": "TefMeister",
@@ -370,7 +370,7 @@
       "developer": "Capcom",
       "engine": "RE Engine",
       "stage": "2026-12-25 night (b317): eight drawn cards with live ammo on the B hold, a second weapon per holster by a long grip, med drink and journal at the back, hand reloads for the Handcannon, the GM 79 and the Wolfsbane; robot-checked on the simulator, not worn yet. Before: 2026-12-25 (b310): no round lost or mixed up in any reload, bombs stay in the hand at the holster, holsters still behind menus, the menu button works with a gamepad connected; robot-checked on the simulator, not worn yet. Before: 2026-12-24 (b309): every reload test passes on the real headset too, robot hands, not worn. Before: 2026-12-23 (b309): a held shell or magazine stays in the hand when the arm stretches, spare and dropped magazines for every gun, also after a load; robot-checked on the simulator, not worn yet. Earlier: 2026-12-22 evening: a pump gun keeps its pump shut after a shot until it is pumped by hand, and the long guns' grab zones sit on their parts; robot-checked on the simulator, not worn yet. Earlier: 2026-12-22 (b297-b303): the right hand works the F2's bolt while the left hand carries the rifle; robot-checked on the simulator, not worn yet. Earlier: 2026-12-22 (b295-b296): the F2's bolt lifts before its pull, a pump or bolt gun's spent case leaves when the action is worked, a dropped magazine lies on the floor; all robot-checked on the simulator, not worn yet. Earlier: 2026-12-22 (b286-b289): a Spheres tab in Enhanced VR Presence for named collision spheres on the hands, body, gun and world, with nodes; each hand stops at them (robot-checked on the simulator, b288); rumble ported (b289). Not worn yet. Earlier: 2026-12-21 late (robot on the simulator, b285): the grip zones are measured from the palm as drawn, not the controller's point (F-504); the robot's hand took the LEMI's magazine at its zone (n=1); Tefa's own hand still to confirm. Earlier: 2026-12-21 (robot on the simulator, b284): eight 'fix written' faults checked working (GAME MENUS keeps the view and stops the hands, Grip zones rows, Game tab switches and ranges, the pose undo, PLAY SLOW / FIRE on the shot clip, the robot start's refusals and named saves) and F-373 finished in b284; F-433's keys wait for Tefa.",
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     },
     {
       "repo": "enslaved-vr",
@@ -574,8 +574,8 @@
       "developer": "Bloober Team (published by Konami); remake of Team Silent’s 2001 original",
       "engine": "Unreal Engine 5.1.1",
       "renderer": "DirectX 12 [reported]",
-      "stage": "2026-12-25 evening (b196 to b199, built and tested at the desk, not run in the game): a guard in front of the opening cutscene's crash (cause: a manager the game never checks for [inferred-static 2026-12-25]), black in both eyes behind load screens, cutscenes black at once and ending in the game's own light colour (a skipped one in black), the weapon in James's own hand through vaults, squeezes, crawls and climbs, melee weapons in his shadow, and a launcher step that places a separate faster-DLSS tool on RTX 20 and 30 cards from the player's own download. Before: 2026-12-25 (b195, pretend headset, robot hands): the three new guns (revolver, lever-action sawn-off, tommy gun) last through dodges, blows, the save menu and a death, each with its own ammo counter on the gun; cured: a gun that drew itself, a crash at a dodge, an invisible gun, a counter gone after a death, every second run click lost, hands working a gun inside menus. A gun part can wear its own picture, bumps, metal and shine. 14 minutes of everything without a crash. Stand-in models; not worn yet.",
-      "updated": "2026-12-25"
+      "stage": "2026-12-26 night (b199, pretend headset, 15 starts): the Oblivion Remastered performance fix gone through whole and its no-code switches measured: nothing to port; b199 crashes at New Game when the key comes late (2 of 2 late, 0 of 5 quick) [measured], next to fix. Before: 2026-12-25 evening (b196 to b199, built and tested at the desk, not run in the game): a guard in front of the opening cutscene's crash (cause: a manager the game never checks for [inferred-static 2026-12-25]), black in both eyes behind load screens, cutscenes black at once and ending in the game's own light colour (a skipped one in black), the weapon in James's own hand through vaults, squeezes, crawls and climbs, melee weapons in his shadow, and a launcher step that places a separate faster-DLSS tool on RTX 20 and 30 cards from the player's own download. Before: 2026-12-25 (b195, pretend headset, robot hands): the three new guns (revolver, lever-action sawn-off, tommy gun) last through dodges, blows, the save menu and a death, each with its own ammo counter on the gun; cured: a gun that drew itself, a crash at a dodge, an invisible gun, a counter gone after a death, every second run click lost, hands working a gun inside menus. A gun part can wear its own picture, bumps, metal and shine. 14 minutes of everything without a crash. Stand-in models; not worn yet.",
+      "updated": "2026-12-26"
     },
     {
       "repo": "the-darkness-vr",

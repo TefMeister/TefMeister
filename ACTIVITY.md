@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-26
+
+- 🥽 **Silent Hill 2:** a performance fix made for Oblivion Remastered was gone through whole and its engine switches measured in the game: nothing in it helps Silent Hill 2, so nothing is taken over; and build 199's crash at New Game was narrowed down: it comes when the key is pressed late (pretend headset)
+
 ## 2026-12-25
 
 - 🥽 **Resident Evil Village:** eight drawn weapon cards with their live ammo open round the hand on a held B, a longer grip at a holster draws a second weapon, the med drink and the journal sit at the back, and the last three guns are opened and loaded by hand (pretend headset, build 317). The crash at every close is cured too: it was our own closing script
