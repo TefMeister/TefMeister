@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-26
 
+- 🥽 **Resident Evil Village:** build 318: on a pistol the left hand holds the magazine while one is in, and takes the gun in two hands while none is; checked by the robot on the pretend headset, not worn yet
 - 🥽 **Silent Hill 2:** the cheap switches of the Oblivion Remastered performance fix were run on the real headset too: none makes a frame faster, and the car park itself runs about 2 ms a frame too slow for the Quest
 - 🔧 **Enhanced VR Presence:** every control of the app was tested one by one against Resident Evil Village on the pretend headset: 276 checks pass, 3 fail and are open, 25 wait for Tefa's eyes; over a dozen faults found on the way are fixed, and the test list, a gun-by-zone table and the collision measurements are in its docs
 - 🥽 **Resident Evil Village:** every gun's grip zones proven by the robot's own hand, from outside in, with the Enhanced VR Presence app driven control by control against build 317 (pretend headset)
