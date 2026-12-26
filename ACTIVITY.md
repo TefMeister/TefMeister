@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-26
 
+- 🥽 **Resident Evil Village:** build 320: the ten new pieces of the rebuild were tried by the robot on the pretend headset and work; one fault found on the way, the gun hand drifting off, and fixed; not worn yet
 - 🥽 **The Darkness:** port b108: every gun in the game can be reloaded by hand (ammunition from the left hip, loaded into the gun, a rack after running dry); checked on the pretend headset, not worn yet
 - 🥽 **Resident Evil Village:** ten more pieces of the rebuild are written and pass their own tests with no game running, among them two shells per grab for the shotguns, the magazine throw, long-gun magazines let go by the left trigger, hand smoothing for guns only and handgun accuracy by the hold; none has been run in the game yet
 - 🥽 **Resident Evil Village:** build 318: on a pistol the left hand holds the magazine while one is in, and takes the gun in two hands while none is; checked by the robot on the pretend headset, not worn yet
