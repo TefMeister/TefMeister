@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-26
 
+- 🥽 **The Darkness:** the ten holster slots and the gun wheel on B passed their run on the pretend headset; the run also showed why a pistol could go missing from the wheel (the game takes another pistol as a hidden left-hand gun), and that is fixed: the hidden gun is now always one of the same kind. Installed as port b105, not yet worn. A frame-rate idea (moving memory uploads in front of the draws) was measured and dropped: it made things a tenth slower.
 - 🥽 **Silent Hill 2:** a performance fix made for Oblivion Remastered was gone through whole and its engine switches measured in the game: nothing in it helps Silent Hill 2, so nothing is taken over; and build 199's crash at New Game was narrowed down: it comes when the key is pressed late (pretend headset)
 
 ## 2026-12-25
