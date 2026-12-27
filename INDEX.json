@@ -585,7 +585,7 @@
       "engine": "Starbreeze in-house (Riddick lineage)",
       "renderer": "Direct3D 12 via ReXGlue (Xenos GPU emulation)",
       "injection": "our own static recompilation of the Xbox 360 release - there has never been a PC version",
-      "stage": "2026-12-27 (port b113, installed, checked on the pretend headset, not yet worn): the water's mirror picture is drawn once per pair of eyes (about 10 to 17 percent more frames); a magazine shows in the left hand on every magazine gun; every gun reloads by hand, ten holster slots, the gun wheel on B; port b114 (built, not run): the mirror picture's side views left out on the game's side for the second eye",
+      "stage": "2026-12-27 (port b115, installed, checked on the pretend headset, not yet worn): standing still the body and the Darkness snakes wait until the head has turned 70 degrees, walking they follow the view; leaving the mirror picture out on the game's own side works but gives only about 4 percent, so it is off by default. Before, the same day (port b113): the water's mirror picture is drawn once per pair of eyes (about 10 to 17 percent more frames); a magazine shows in the left hand on every magazine gun; every gun reloads by hand, ten holster slots, the gun wheel on B",
       "updated": "2026-12-27"
     },
     {
