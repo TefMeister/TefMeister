@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-27
 
+- 🥽 **Resident Evil Village:** build 323: the left hand steers every long gun, held at its front or by its seated magazine, and a pistol is not steered; checked by the robot on the pretend headset, not worn yet
 - 🥽 **The Darkness:** port b115: standing still you can look round at the Darkness snakes, the body waits until your head has turned 70 degrees, and while walking they follow your view; checked on the pretend headset, not worn yet
 - 🥽 **Resident Evil Village:** build 322: the two revolvers follow the handgun accuracy rule, a hand on the slide counts as one hand, and hand smoothing has three plain settings; checked by the robot on the pretend headset, not worn yet
 - 📦 **Lanes 0.143.0:** five more optional tools from other makers, each only when you tick it (DLSS Swapper, geo-11, and three at your own risk), and every new game is made to run in the background from its first day; with 0.142.0 the same day, every download is named on one page and each ready-made program was tried first in a throwaway Windows and scanned. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.143.0)
