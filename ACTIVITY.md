@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-27
 
+- 🥽 **It never gets old:** the thin branches of ten kinds of leafy trees now move a little, each on its own, at a cost of 1.6 ms a picture beside the pines; and one day in the game lasts 96 real minutes instead of 48; checked on the pretend headset, not worn yet
 - 🥽 **Resident Evil Village:** build 323: the left hand steers every long gun, held at its front or by its seated magazine, and a pistol is not steered; checked by the robot on the pretend headset, not worn yet
 - 🥽 **The Darkness:** port b115: standing still you can look round at the Darkness snakes, the body waits until your head has turned 70 degrees, and while walking they follow your view; checked on the pretend headset, not worn yet
 - 🥽 **Resident Evil Village:** build 322: the two revolvers follow the handgun accuracy rule, a hand on the slide counts as one hand, and hand smoothing has three plain settings; checked by the robot on the pretend headset, not worn yet
