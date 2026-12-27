@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-27
 
+- 📦 **Lanes 0.143.0:** five more optional tools from other makers, each only when you tick it (DLSS Swapper, geo-11, and three at your own risk), and every new game is made to run in the background from its first day; with 0.142.0 the same day, every download is named on one page and each ready-made program was tried first in a throwaway Windows and scanned. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.143.0)
 - 🥽 **The Darkness:** port b113: the first frame taken apart showed the scene drawn twice for each eye; the water's mirror picture is now drawn once per pair of eyes, about 10 to 17 percent more frames on the pretend headset, and a magazine shows in the left hand on every magazine gun
 
 ## 2026-12-26
