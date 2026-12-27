@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-28
 
+- 🥽 **Silent Hill 2:** a steady 72 frames a second in the headset for the first time, worn at the lookout car park: OFXR-Bridge by tig3rmast3r draws the frames in between, with clean hands and no delay felt, and a newer DLSS version makes the picture far better; this is how the mod will be played
 - 🥽 **It never gets old:** the swaying trees and the longer days worn in the headset: the trees look far better than still ones, with no drop in frame rate, and the day length feels right
 
 ## 2026-12-27
