@@ -585,8 +585,8 @@
       "engine": "Starbreeze in-house (Riddick lineage)",
       "renderer": "Direct3D 12 via ReXGlue (Xenos GPU emulation)",
       "injection": "our own static recompilation of the Xbox 360 release - there has never been a PC version",
-      "stage": "2026-12-26 (port b108, installed, checked on the pretend headset, not yet worn): every gun reloads by hand (ammunition from the left hip, loaded into the gun, a rack after running dry); ten holster slots, any gun carried in any of them, the gun wheel on B, and every pistol stays on the wheel",
-      "updated": "2026-12-26"
+      "stage": "2026-12-27 (port b113, installed, checked on the pretend headset, not yet worn): the water's mirror picture is drawn once per pair of eyes (about 10 to 17 percent more frames); a magazine shows in the left hand on every magazine gun; every gun reloads by hand, ten holster slots, the gun wheel on B",
+      "updated": "2026-12-27"
     },
     {
       "repo": "condemned-2-vr",

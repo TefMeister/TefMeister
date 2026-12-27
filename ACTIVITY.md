@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-27
+
+- 🥽 **The Darkness:** port b113: the first frame taken apart showed the scene drawn twice for each eye; the water's mirror picture is now drawn once per pair of eyes, about 10 to 17 percent more frames on the pretend headset, and a magazine shows in the left hand on every magazine gun
+
 ## 2026-12-26
 
 - 🥽 **Resident Evil Village:** build 320: the ten new pieces of the rebuild were tried by the robot on the pretend headset and work; one fault found on the way, the gun hand drifting off, and fixed; not worn yet
