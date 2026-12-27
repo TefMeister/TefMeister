@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-28
+
+- 🥽 **It never gets old:** the swaying trees and the longer days worn in the headset: the trees look far better than still ones, with no drop in frame rate, and the day length feels right
+
 ## 2026-12-27
 
 - 🥽 **It never gets old:** armor as extra health, tough robots, the skill books and the level-up rules seen working in the game for the first time; points that wait are now kept in the save; and all 103 kinds of leafy trees sway, with up to 86 frames a second in the swamp where ten kinds alone gave 61; checked on the pretend headset
