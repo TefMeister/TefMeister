@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-28
 
+- 🥽 **Mad Max:** build b030: the world now stays whole around Max wherever you look, on foot and behind the wheel; the sky, the sun and smoke stay in place, and the view is as steady as the game's own camera; checked on the pretend headset, not worn yet
 - 📦 **Lanes 0.143.1:** a fix round of 21 faults: a new Claude window starts in seconds instead of up to a minute, a second window can no longer write into a game another one is working on, a clip you ask for goes before the automatic recording, and programs without a well-known signature really run in the throwaway Windows, so a trial shows what they do. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.143.1)
 - 🥽 **Silent Hill 2:** a steady 72 frames a second in the headset for the first time, worn at the lookout car park: OFXR-Bridge by tig3rmast3r draws the frames in between, with clean hands and no delay felt, and a newer DLSS version makes the picture far better; this is how the mod will be played
 - 🥽 **It never gets old:** the swaying trees and the longer days worn in the headset: the trees look far better than still ones, with no drop in frame rate, and the day length feels right
