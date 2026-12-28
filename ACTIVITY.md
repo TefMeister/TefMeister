@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-28
 
+- 📦 **Lanes 0.143.4:** a fix round of eleven faults: a game driven in the background no longer stays on top of your windows after a key press, the pretend gamepad no longer opens empty tabs in the terminal, and a session now ends with a question or a saved prompt, never both. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.143.4)
 - 🥽 **Mad Max:** Max now has his own arms, hands and legs in VR, following the controllers, and the world stays whole around him on foot and in the car; seen on the pretend headset, the first real headset test is next
 - 🥽 **Mad Max:** build b030: the world now stays whole around Max wherever you look, on foot and behind the wheel; the sky, the sun and smoke stay in place, and the view is as steady as the game's own camera; checked on the pretend headset, not worn yet
 - 📦 **Lanes 0.143.1:** a fix round of 21 faults: a new Claude window starts in seconds instead of up to a minute, a second window can no longer write into a game another one is working on, a clip you ask for goes before the automatic recording, and programs without a well-known signature really run in the throwaway Windows, so a trial shows what they do. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.143.1)
