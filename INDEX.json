@@ -585,8 +585,8 @@
       "engine": "Starbreeze in-house (Riddick lineage)",
       "renderer": "Direct3D 12 via ReXGlue (Xenos GPU emulation)",
       "injection": "our own static recompilation of the Xbox 360 release - there has never been a PC version",
-      "stage": "2026-12-27 (port b115, installed, checked on the pretend headset, not yet worn): standing still the body and the Darkness snakes wait until the head has turned 70 degrees, walking they follow the view; leaving the mirror picture out on the game's own side works but gives only about 4 percent, so it is off by default. Before, the same day (port b113): the water's mirror picture is drawn once per pair of eyes (about 10 to 17 percent more frames); a magazine shows in the left hand on every magazine gun; every gun reloads by hand, ten holster slots, the gun wheel on B",
-      "updated": "2026-12-27"
+      "stage": "2026-12-28 (ports b117 and b118, built, not run yet): the port reads the hand spheres and the body's widths and hand size that the Enhanced VR Presence app writes. Before, 2026-12-27 (port b115, worn): standing still the body and the Darkness snakes wait until the head has turned, 70 degrees as worn was a little too wide and is now 60, walking they follow the view; leaving the mirror picture out on the game's own side works but gives only about 4 percent, so it is off by default. Before, the same day (port b113): the water's mirror picture is drawn once per pair of eyes (about 10 to 17 percent more frames); a magazine shows in the left hand on every magazine gun; every gun reloads by hand, ten holster slots, the gun wheel on B",
+      "updated": "2026-12-28"
     },
     {
       "repo": "condemned-2-vr",
