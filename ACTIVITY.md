@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-29
+
+- 🥽 **Silent Hill 2:** the power lines now show in the puddles across the whole game, not only at the first car park (worn and approved), and the cause of the pulsing glass indoors was found: the store of distant light was rebuilt differently for every picture; it now holds still
+
 ## 2026-12-28
 
 - 🔧 **It never gets old:** the Mojave horizon got mountains all round, a proper Mount Charleston and more of the Vegas skyline, with three public mods (by Gerald, Spifferino and FireKahuna) and a tiny plugin of ours that lets them sit beside the rest of the list; checked in the files on the PC, and the first look in the game is next
