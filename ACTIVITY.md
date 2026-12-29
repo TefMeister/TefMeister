@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-29
 
+- 🥽 **Resident Evil Village:** build 324: all six faults from the last evening in the headset are answered: the left hand stays on the magazine all the way into the gun, the M1897 shotgun loads and pumps only by hand, a long press at a holster spot gives the item kept there, also with a gun in hand, and medicine is drunk only by the trigger; checked by the robot on the pretend headset, not worn yet
 - 🥽 **Silent Hill 2:** the crash that could end a New Game is found: the game's own code ran past the end of one of its lists when something joined that list midway; a guard now stops that, and it caught one in the running game, which carried on into the opening scene; and the flashlight no longer flicks to full brightness when it is switched; checked on the pretend headset, not worn yet
 - 🥽 **Silent Hill 2:** the power lines now show in the puddles across the whole game, not only at the first car park (worn and approved), and the cause of the pulsing glass indoors was found: the store of distant light was rebuilt differently for every picture; it now holds still
 
