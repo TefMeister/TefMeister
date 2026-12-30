@@ -8,7 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-30
 
-- 🔨 **Hard Reset:** our own rocket launcher is rebuilt piece by piece as a clean, finely detailed model, with all eight of its movements kept: magazine, turning drum, pull handle, laser (a model so far, not in the game yet)
+- 🔨 **Hard Reset:** our own rocket launcher is rebuilt piece by piece as a clean, finely detailed model, with all eight of its movements kept: magazine, turning drum, pull handle, laser; it now wears the rust brown of the game's own gun and has two mouths, one plain hole and a big one that comes with the four-rocket drum (a model so far, not in the game yet)
 - 🔍 **Hard Reset:** the game's own model files can now be read directly, for the first time: the small ball-shaped robot and its brother with the saw come out whole, with parts, bones and pictures (they stay on the PC)
 
 ## 2026-12-29
