@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-30
 
+- ✅ **Silent Hill 2:** the shimmering light is found: round small bright openings in dark rooms (a garage door gap, a boarded window) the bounced light faded and jumped back. The game now remembers that light for longer, and at the garage gap the wandering patches went from 5 % of the picture to half a percent, at no cost in frame rate
 - 🔨 **Silent Hill 2:** the three new guns (a lever shotgun, a revolver and a tommy gun) are rebuilt from still models into real guns with insides and moving parts, in polished wood and worn steel (models, not in the game yet)
 - 🔨 **Hard Reset:** a handgun of our own is modelled, the KD-9: dark bolted armour, a heat-blued barrel, a round counter on its back, with a slide, trigger and magazine that really move, and three attachments: a longer magazine, an enemy tracker under the muzzle and a slide lock (a model, not in the game yet)
 - ✅ **Hard Reset:** Hard Reset Redux accepts changes to its own rules: one altered number turned a lamp in the main menu green, so ammunition, energy, speeds and damage can be tuned there; the mod now moves over to Redux for good
