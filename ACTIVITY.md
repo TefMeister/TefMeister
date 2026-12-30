@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-30
 
+- 🔨 **Silent Hill 2:** the three new guns (a lever shotgun, a revolver and a tommy gun) are rebuilt from still models into real guns with insides and moving parts, in polished wood and worn steel (models, not in the game yet)
 - 🔨 **Hard Reset:** a handgun of our own is modelled, the KD-9: dark bolted armour, a heat-blued barrel, a round counter on its back, with a slide, trigger and magazine that really move, and three attachments: a longer magazine, an enemy tracker under the muzzle and a slide lock (a model, not in the game yet)
 - ✅ **Hard Reset:** Hard Reset Redux accepts changes to its own rules: one altered number turned a lamp in the main menu green, so ammunition, energy, speeds and damage can be tuned there; the mod now moves over to Redux for good
 - 🔍 **Hard Reset:** the newer Hard Reset Redux turned out to keep its rules (guns, ammo, energy, enemies) as plain readable text, and nearly all of the older game's rule files are in it under the same names: a good start for bringing our mod over
