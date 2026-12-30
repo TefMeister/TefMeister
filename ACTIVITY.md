@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-30
+
+- 🔍 **Hard Reset:** the game's own model files can now be read directly, for the first time: the small ball-shaped robot and its brother with the saw come out whole, with parts, bones and pictures (they stay on the PC)
+
 ## 2026-12-29
 
 - 🥽 **Silent Hill 2:** a cutscene now hands the game back after about half a second of black instead of three seconds (6 of 6 filmed ends clean), and James looks at the first enemy when the radio scene ends: the mod used to turn him back to where he faced before every cutscene, and to one fixed direction after every load; both are cured. The gun on the mannequin's table comes loaded with seven bullets, and the medicine box in that room now stands at the far end of the desk, clear of the gun; checked on the pretend headset, not worn yet
