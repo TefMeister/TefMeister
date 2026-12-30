@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-30
 
+- 🔍 **Hard Reset:** the newer Hard Reset Redux turned out to keep its rules (guns, ammo, energy, enemies) as plain readable text, and nearly all of the older game's rule files are in it under the same names: a good start for bringing our mod over
 - 🔨 **Hard Reset:** a cyber katana of our own is modelled: white armour, a glowing blue edge, a wrapped grip and a scabbard the blade really slides into; and three ammunition boxes are rebuilt as clean models with straight lids and paint on every side
 - 🔨 **Hard Reset:** our own rocket launcher is rebuilt piece by piece as a clean, finely detailed model, with all eight of its movements kept: magazine, turning drum, pull handle, laser; it now wears the rust brown of the game's own gun and has two mouths, one plain hole and a big one that comes with the four-rocket drum (a model so far, not in the game yet)
 - 🔍 **Hard Reset:** the game's own model files can now be read directly, for the first time: the small ball-shaped robot and its brother with the saw come out whole, with parts, bones and pictures (they stay on the PC)
