@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2026-12-31
+
+- ✅ **Silent Hill 2:** seen in the headset, the shimmering light in dark rooms is much calmer, and the flashlight no longer flicks bright for an instant
+
 ## 2026-12-30
 
 - ✅ **Silent Hill 2:** the shimmering light is found: round small bright openings in dark rooms (a garage door gap, a boarded window) the bounced light faded and jumped back. The game now remembers that light for longer, and at the garage gap the wandering patches went from 5 % of the picture to half a percent, at no cost in frame rate
