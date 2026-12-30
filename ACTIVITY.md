@@ -8,6 +8,8 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-31
 
+- 🔨 **Hard Reset:** both spider robots are finished as clean models: rounder joints, hoses and pressure ball, soft edges with the wear where it belongs, all their joints still moving (models so far, not in the game yet)
+- 🔨 **Silent Hill 2:** our own revolver now follows its first model's curves and wears its worn steel and old wood, with a drum that swings out and six loose rounds (a model so far, not in the game yet)
 - ✅ **Silent Hill 2:** seen in the headset, the shimmering light in dark rooms is much calmer, and the flashlight no longer flicks bright for an instant
 
 ## 2026-12-30
