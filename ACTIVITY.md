@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-31
 
+- 📦 **Lanes 0.145.0:** the heat watch: when a game closes, Lanes says whether it kept a part of the PC at its heat limit, and makes that the first fault to fix on that game; only three cool runs in a row close it. It reads and reports, and never touches fans or power settings. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.145.0)
 - ✅ **The Darkness:** found why the game ran the processor so hot: two of its threads waited by asking over and over at full speed. They rest now, and in the mansion the time at the heat limit went from 69 percent to none, at the same frame rate (pretend headset, port b153)
 - ✅ **3D Model Reforge:** a marking window works: paint over what is wrong on a 3D model and write a note, and each mark is kept as an exact place on the model, with the camera of its picture, so nothing has to be compared by eye again. Its first job is done: eight marked spots on a revolver, all mended.
 - ✅ **Resident Evil Village:** a second handgun works in the left hand: it comes from a spot at your back, fires with the left trigger, and the empty right hand drops its magazine, pushes a new one in and racks it
