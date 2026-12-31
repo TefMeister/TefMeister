@@ -9,7 +9,7 @@ story of any project, open its repo and read `modding-notes/`.
 ## 2026-12-31
 
 - ✅ **Resident Evil Village:** a second handgun works in the left hand: it comes from a spot at your back, fires with the left trigger, and the empty right hand drops its magazine, pushes a new one in and racks it
-- ✅ **Resident Evil Village:** the first form of a left-handed profile works with two pistols and the automatic shotgun: the gun in the left hand, the reload by the right one, holsters and ammo pouch on the other side
+- ✅ **Resident Evil Village:** the first form of a left-handed profile works with eight guns, five pistols, two automatic rifles and a shotgun: the gun in the left hand, the reload by the right one, holsters and ammo pouch on the other side
 - ✅ **Resident Evil Village:** the gun's trigger now moves exactly as far as you pull and fires half way; fingers part sideways around what is pushed between them; Ethan's stomach no longer turns along with your head
 - ✅ **Silent Hill 2:** found why a wall could be darker in one eye than in the other: the game looks for bounced light in each eye's own picture first, and at the picture's edge there is nothing left to find. It now looks only in the room itself, and standing still both eyes match
 - 🔨 **Hard Reset:** both spider robots are finished as clean models: rounder joints, hoses and pressure ball, soft edges with the wear where it belongs, all their joints still moving (models so far, not in the game yet)
