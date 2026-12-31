@@ -8,7 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-31
 
-- ✅ **3D Model Reforge:** a marking window works: paint over what is wrong on a 3D model and write a note, and each mark is kept as an exact place on the model, with the camera of its picture, so nothing has to be compared by eye again.
+- ✅ **3D Model Reforge:** a marking window works: paint over what is wrong on a 3D model and write a note, and each mark is kept as an exact place on the model, with the camera of its picture, so nothing has to be compared by eye again. Its first job is done: eight marked spots on a revolver, all mended.
 - ✅ **Resident Evil Village:** a second handgun works in the left hand: it comes from a spot at your back, fires with the left trigger, and the empty right hand drops its magazine, pushes a new one in and racks it
 - ✅ **Resident Evil Village:** the first form of a left-handed profile works with eight guns, five pistols, two automatic rifles and a shotgun: the gun in the left hand, the reload by the right one, holsters and ammo pouch on the other side
 - ✅ **Resident Evil Village:** the gun's trigger now moves exactly as far as you pull and fires half way; fingers part sideways around what is pushed between them; Ethan's stomach no longer turns along with your head
