@@ -11,6 +11,7 @@ story of any project, open its repo and read `modding-notes/`.
 - ✅ **Silent Hill 2:** found why a wall could be darker in one eye than in the other: the game looks for bounced light in each eye's own picture first, and at the picture's edge there is nothing left to find. It now looks only in the room itself, and standing still both eyes match
 - 🔨 **Hard Reset:** both spider robots are finished as clean models: rounder joints, hoses and pressure ball, soft edges with the wear where it belongs, all their joints still moving (models so far, not in the game yet)
 - 🔨 **Silent Hill 2:** our own revolver now follows its first model's curves and wears its worn steel and old wood, with a drum that swings out and six loose rounds (a model so far, not in the game yet)
+- 🔨 **Silent Hill 2:** our own tommy gun and lever shotgun got the same treatment: their shapes follow their first models closely, the old worn steel and wood are back on them, and the shotgun now has scratches and rust like the tommy gun (models so far, not in the game yet)
 - ✅ **Silent Hill 2:** seen in the headset, the shimmering light in dark rooms is much calmer, and the flashlight no longer flicks bright for an instant
 
 ## 2026-12-30
