@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2026-12-31
 
+- ✅ **The Darkness:** found why the game ran the processor so hot: two of its threads waited by asking over and over at full speed. They rest now, and in the mansion the time at the heat limit went from 69 percent to none, at the same frame rate (pretend headset, port b153)
 - ✅ **3D Model Reforge:** a marking window works: paint over what is wrong on a 3D model and write a note, and each mark is kept as an exact place on the model, with the camera of its picture, so nothing has to be compared by eye again. Its first job is done: eight marked spots on a revolver, all mended.
 - ✅ **Resident Evil Village:** a second handgun works in the left hand: it comes from a spot at your back, fires with the left trigger, and the empty right hand drops its magazine, pushes a new one in and racks it
 - ✅ **Resident Evil Village:** the first form of a left-handed profile works with eight guns, five pistols, two automatic rifles and a shotgun: the gun in the left hand, the reload by the right one, holsters and ammo pouch on the other side
