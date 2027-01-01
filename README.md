@@ -36,7 +36,6 @@ Reverse engineering: taking the game apart to find its camera and drawing code, 
 | Game | Engine | Where it stands | Updated | Repo |
 | --- | --- | --- | --- | --- |
 | **Prince of Persia** (2008) | Scimitar | 🔧 Reinstalled and tried the close-up camera: it blacks out the whole game, menus included, so the camera rule must switch on in play only. | 12-17 | [prince-of-persia-2008-vr](https://github.com/TefMeister/prince-of-persia-2008-vr) |
-| **Futurama** (2003) | PlayStation 2 (in the PCSX2 emulator) | 🔧 Project started: nobody else is making this game VR, and a VR build of the PS2 emulator exists for Windows that our work can sit on. | 01-01 | [futurama-vr](https://github.com/TefMeister/futurama-vr) |
 
 ### ⏸ Paused
 

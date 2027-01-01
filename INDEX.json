@@ -639,15 +639,6 @@
       "engine": "Build engine (played through RazeXR PCVR, GameOrDie007's PC VR port of Team Beef's RazeXR)",
       "stage": "2026-11-28: our Meshy remakes of Blood's weapons in a blocky cube look, held in the hand as voxels in RazeXR PCVR; first worn the same day (Tefa: \"Blood works well!\"). Still to check gun by gun: size, hold, moving parts, frame rate.",
       "updated": "2026-11-28"
-    },
-    {
-      "repo": "futurama-vr",
-      "game": "Futurama",
-      "year": 2003,
-      "developer": "Unique Development Studios",
-      "engine": "unknown, most likely the studio's own (PlayStation 2; run in the PCSX2 emulator)",
-      "stage": "2027-01-01: project started, nothing run yet. Nobody else is making this game VR [reported]; the route is PenguinScreen2, a VR build of the PCSX2 emulator with one tuning file per game, which has a Windows download. The disc is on its way.",
-      "updated": "2027-01-01"
     }
   ],
   "notes_for_ai_readers": [
