@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2027-01-01
 
+- 🔍 **Futurama:** a new project, the 2003 PlayStation 2 game in VR. Nobody else is making it; our work will sit on a VR build of the PS2 emulator. Repo: [futurama-vr](https://github.com/TefMeister/futurama-vr).
 - 🥽 **The Darkness:** Tefa wore b158 and found the frame rate much better; the next build, b159, draws nothing on the screen while the Darkness speaks and is now the one on the Desktop.
 - 🔍 **Silent Hill 2:** the uncover glow (a brighter patch left for seconds where a hand or the picture's edge had just been) has its cause found and a cure that measures right on the real headset: two of the bounce light's pictures were stored too coarsely for a long memory (b267). Worn, the cure makes the street look flat and too bright, so the old depth has to be given back on purpose first.
 - 🔍 **The Darkness:** the dark frame shown while the Darkness speaks is now a black tunnel that closes in with barbed tentacles growing out of its rim (b158, now the build on the Desktop, still to be worn); and the game's start now keeps the processor cooler: the fast cores run a little slower while the game is up, 27 watts and 11 degrees less for under 2 percent of frame rate
