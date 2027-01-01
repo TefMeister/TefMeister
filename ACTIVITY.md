@@ -8,6 +8,8 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2027-01-01
 
+- ✅ **Silent Hill 2:** the held hand now has a set angle on every gun zone, and every shot gives a recoil kick that the Enhanced VR Presence app can hold on a frame; proven on the pretend headset, still to be worn (b263)
+- ✅ **Enhanced VR Presence:** three sliders (tip, swing, roll) turn the held hand on each grip zone, and the Timings tab's shot timings work in a real game, Silent Hill 2; proven on the pretend headset
 - ✅ **Silent Hill 2:** Enhanced VR Presence runs in the game on the shared game half: grip zones on all six guns, the left hand held on a gun part by the app or by the grip, and a saved hand pose per gun and zone; a held gun or plank pushes doors open like a hand, and the picture goes dark where the head passes through a wall; all proven on the pretend headset (b261)
 - ✅ **Enhanced VR Presence:** the shared game half runs in its first real game, Silent Hill 2, and reads and writes its files off the game's own thread; a new live test asks a running game the app's questions
 - 🔍 **The Darkness:** the graphics card's time in the heaviest street is measured pass by pass: it is pixel count spread over about fifteen lights; shading the outer picture more coarsely was built and measured, saves about 6 percent, and stays off
