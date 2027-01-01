@@ -8,6 +8,8 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2027-01-01
 
+- ✅ **Resident Evil Village:** grip zones can be shaped freely with nodes, and a second zone round a moving part starts the hand's way onto it early; proven by the robot in the game, still to be worn (b330)
+- ✅ **Enhanced VR Presence:** the picture of a zone's shape and the node editor now work for Resident Evil Village too: nodes set in the real window reach the real game
 - 🆕 **Gameworld Blueprint:** a new helper, public from its first day: a game's rooms as plain blocks with no game running, a fly camera, and numbered marks (place, move, remove, steps) that cannot sink into a table unless told to; its first reader took one area of Silent Hill 2 out of the running game in 27 seconds. Version 0.1.0 is a download; it passes its own tests and has not been used in earnest yet.
 - ✅ **Silent Hill 2:** the held hand now has a set angle on every gun zone, and every shot gives a recoil kick that the Enhanced VR Presence app can hold on a frame; proven on the pretend headset, still to be worn (b263)
 - ✅ **Enhanced VR Presence:** three sliders (tip, swing, roll) turn the held hand on each grip zone, and the Timings tab's shot timings work in a real game, Silent Hill 2; proven on the pretend headset
