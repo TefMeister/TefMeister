@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2027-01-01
 
+- 🆕 **Gameworld Blueprint:** a new helper, public from its first day: a game's rooms as plain blocks with no game running, a fly camera, and numbered marks (place, move, remove, steps) that cannot sink into a table unless told to; its first reader took one area of Silent Hill 2 out of the running game in 27 seconds. Version 0.1.0 is a download; it passes its own tests and has not been used in earnest yet.
 - ✅ **Silent Hill 2:** the held hand now has a set angle on every gun zone, and every shot gives a recoil kick that the Enhanced VR Presence app can hold on a frame; proven on the pretend headset, still to be worn (b263)
 - ✅ **Enhanced VR Presence:** three sliders (tip, swing, roll) turn the held hand on each grip zone, and the Timings tab's shot timings work in a real game, Silent Hill 2; proven on the pretend headset
 - ✅ **Silent Hill 2:** Enhanced VR Presence runs in the game on the shared game half: grip zones on all six guns, the left hand held on a gun part by the app or by the grip, and a saved hand pose per gun and zone; a held gun or plank pushes doors open like a hand, and the picture goes dark where the head passes through a wall; all proven on the pretend headset (b261)

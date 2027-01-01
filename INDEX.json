@@ -222,6 +222,15 @@
       "stage_latest": "2027-01-01: the game's side of the app is one shared piece every game takes in unchanged, proven against a pretend game with the real window; zones can be shaped with nodes in the window; the app lists its games and takes in any game built on the shared piece without being told, and can stay behind the game and be driven by keys (pretend game so far). Before: 2026-12-26: every control tested one by one against Resident Evil Village on the simulator (276 pass, 3 fail and open, 25 for Tefa); test list, gun-by-zone table and collision measurements in docs. Before: 2026-12-23: made a public repo (Tefa); whole history checked clean by the privacy guard first. Work in progress: it reaches Resident Evil Village, The Darkness, Silent Hill 2, Condemned 2 and Ashes 2063, mostly proven on the pretend headset. No download yet."
     },
     {
+      "name": "gameworld-blueprint",
+      "visibility": "public",
+      "url": "https://github.com/TefMeister/gameworld-blueprint",
+      "purpose": "Gameworld Blueprint: a game's own rooms as plain blocks, flown through with no game running, and numbered marks on them (place, move, remove, a step, a note) with a no-sinking rule; one exact list per area for whoever builds the mod. A reader per game reads the loaded area out of the running game; the first is Silent Hill 2 (2024) through UEVR. No game content in the repo.",
+      "licence": "MIT",
+      "stage": "0.1.0 (2027-01-01, released): the first version, built and passing its own tests (23 rule checks, 19 window checks on a copy of an area); one area of Silent Hill 2 read out (6,605 things, 625 points, 27 s); not used in earnest yet.",
+      "updated": "2027-01-01"
+    },
+    {
       "name": "pcvr-performance-optimizer",
       "visibility": "public",
       "url": "https://github.com/TefMeister/pcvr-performance-optimizer",
