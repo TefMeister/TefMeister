@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2027-01-01
 
+- ✅ **Enhanced VR Presence:** the app now lists its games and takes in any game built on the shared piece without being told about it, can stay behind the game and be driven by keys, and a zone's nodes are edited in the window; proven on a pretend game so far
 - ✅ **Enhanced VR Presence:** the game's side of the app is now one shared piece that every game takes in unchanged, proven against a pretend game with the real window; zones can be shaped with nodes
 
 ## 🗂️ Older months
