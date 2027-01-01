@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2027-01-01
 
+- ✅ **The Darkness:** while the Darkness speaks, the game's own screen effect is switched off (it cost a seventh of the frame rate in the Chinatown street, 72 to 63 on the pretend headset) and a dark frame with barbed tentacles comes in at the rim of the view instead; grip zones shaped with nodes also run in the port; test copies, still to be worn (b157)
 - ✅ **Enhanced VR Presence:** the shared game half now reads the Body tab's and the Spheres tab's settings for every game, proven on the pretend game; a test can no longer start the real robot hands
 - ✅ **Resident Evil Village:** grip zones can be shaped freely with nodes, and a second zone round a moving part starts the hand's way onto it early; proven by the robot in the game, still to be worn (b330)
 - ✅ **Enhanced VR Presence:** the picture of a zone's shape and the node editor now work for Resident Evil Village too: nodes set in the real window reach the real game
