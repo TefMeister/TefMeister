@@ -219,7 +219,7 @@
       "visibility": "public",
       "url": "https://github.com/TefMeister/enhanced-vr-presence",
       "purpose": "One desktop window for the fine work on a flat-to-VR mod: a fly camera round the hands and the gun, hands placed by the window, moves stepped frame by frame on a slider; growing into the one app for the poser family (one tab per helper), the same on the desktop and in the headset through Window View.",
-      "stage_latest": "2026-12-26: every control tested one by one against Resident Evil Village on the simulator (276 pass, 3 fail and open, 25 for Tefa); test list, gun-by-zone table and collision measurements in docs. Before: 2026-12-23: made a public repo (Tefa); whole history checked clean by the privacy guard first. Work in progress: it reaches Resident Evil Village, The Darkness, Silent Hill 2, Condemned 2 and Ashes 2063, mostly proven on the pretend headset. No download yet."
+      "stage_latest": "2027-01-01: the game's side of the app is one shared piece every game takes in unchanged, proven against a pretend game with the real window; zones can be shaped with nodes. Before: 2026-12-26: every control tested one by one against Resident Evil Village on the simulator (276 pass, 3 fail and open, 25 for Tefa); test list, gun-by-zone table and collision measurements in docs. Before: 2026-12-23: made a public repo (Tefa); whole history checked clean by the privacy guard first. Work in progress: it reaches Resident Evil Village, The Darkness, Silent Hill 2, Condemned 2 and Ashes 2063, mostly proven on the pretend headset. No download yet."
     },
     {
       "name": "pcvr-performance-optimizer",
