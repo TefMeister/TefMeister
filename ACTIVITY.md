@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2027-01-01
 
+- ✅ **Enhanced VR Presence:** the shared game half now reads the Body tab's and the Spheres tab's settings for every game, proven on the pretend game; a test can no longer start the real robot hands
 - ✅ **Resident Evil Village:** grip zones can be shaped freely with nodes, and a second zone round a moving part starts the hand's way onto it early; proven by the robot in the game, still to be worn (b330)
 - ✅ **Enhanced VR Presence:** the picture of a zone's shape and the node editor now work for Resident Evil Village too: nodes set in the real window reach the real game
 - 🆕 **Gameworld Blueprint:** a new helper, public from its first day: a game's rooms as plain blocks with no game running, a fly camera, and numbered marks (place, move, remove, steps) that cannot sink into a table unless told to; its first reader took one area of Silent Hill 2 out of the running game in 27 seconds. Version 0.1.0 is a download; it passes its own tests and has not been used in earnest yet.
