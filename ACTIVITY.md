@@ -8,6 +8,7 @@ story of any project, open its repo and read `modding-notes/`.
 
 ## 2027-01-02
 
+- 🧰 **Lanes 0.146.3 released:** a session that grows long, or moves to another game, hands its work to a fresh window; big test runs wait until your game is closed; and 21 faults of Lanes itself are fixed. [Release](https://github.com/TefMeister/lanes-plugin/releases/tag/v0.146.3)
 - 🔍 **Silent Hill 2:** found why upright stripes show in the mist on head turns: each freshly uncovered strip of mist takes its light from the frame before. A first switchable cure is built; worn, it is not yet good enough.
 
 ## 2027-01-01
