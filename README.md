@@ -60,9 +60,9 @@ Reverse engineering: taking the game apart to find its camera and drawing code, 
 | **Far Cry 3: Blood Dragon** (2013) | Dunia | ⏸ Paused: DrGonzaga's Blood Dragon VR is out as a playable beta | 12-12 | [far-cry-3-blood-dragon-vr](https://github.com/TefMeister/far-cry-3-blood-dragon-vr) |
 | **Alice: Madness Returns** (2011) | Unreal Engine 3 | ⏸ Paused: someone else is making an Alice VR mod | 12-12 | [alice-madness-returns-vr](https://github.com/TefMeister/alice-madness-returns-vr) |
 | **Heavy Rain** (2010) | Quantic Dream engine | ⏸ Paused: adore11s is making a Heavy Rain VR mod | 12-12 | [heavy-rain-vr](https://github.com/TefMeister/heavy-rain-vr) |
-| **Bulletstorm: Full Clip Edition** (2011) | Unreal Engine 3 | ⏸ Paused: an official Bulletstorm VR exists, and someone else is making a VR mod | 12-12 | [bulletstorm-vr](https://github.com/TefMeister/bulletstorm-vr) |
+| **Bulletstorm: Full Clip Edition** (2011) | Unreal Engine 3 | ⏸ Paused: an official Bulletstorm VR exists, and DevDoesDevThings' VR mod for the original is in public beta | 01-02 | [bulletstorm-vr](https://github.com/TefMeister/bulletstorm-vr) |
 | **Alan Wake** (2010) | Remedy engine | ⏸ Paused: fholger's Alan Wake VR mod is out | 10-25 | [alan-wake-vr](https://github.com/TefMeister/alan-wake-vr) |
-| **Deus Ex: Mankind Divided** (2016) | Dawn Engine | ⏸ Paused: someone else is making a Deus Ex: Mankind Divided VR mod | 10-27 | [deus-ex-mankind-divided-vr](https://github.com/TefMeister/deus-ex-mankind-divided-vr) |
+| **Deus Ex: Mankind Divided** (2016) | Dawn Engine | ⏸ Paused: BerZerker96's Deus Ex: Mankind Divided VR mod is out | 01-02 | [deus-ex-mankind-divided-vr](https://github.com/TefMeister/deus-ex-mankind-divided-vr) |
 | **The Evil Within** (2014) | id Tech 5 | ⏸ Paused: a VR mod is being worked on | 10-27 | [the-evil-within-vr](https://github.com/TefMeister/the-evil-within-vr) |
 | **Borderlands GOTY Enhanced** (2009) | Unreal Engine 3 | ⏸ Paused: a VR mod already exists (Mastersellz's BL1GOTYVR) | 09-26 | [borderlands-goty-vr](https://github.com/TefMeister/borderlands-goty-vr) |
 | **Enslaved: Odyssey to the West** (2013) | Unreal Engine 3 | ⏸ Paused: univrsal's ue3-vr already plays Enslaved in VR | 12-23 | [enslaved-vr](https://github.com/TefMeister/enslaved-vr) |
