@@ -6,6 +6,10 @@ A short, dated line whenever the work moved forward, newest first: something tha
 found, a piece built and proven, a release. Work still waiting for its test stays on the boards. For the full
 story of any project, open its repo and read `modding-notes/`.
 
+## 2027-01-02
+
+- 🔍 **Silent Hill 2:** found why upright stripes show in the mist on head turns: each freshly uncovered strip of mist takes its light from the frame before. A first switchable cure is built; worn, it is not yet good enough.
+
 ## 2027-01-01
 
 - 🥽 **The Darkness:** Tefa wore b158 and found the frame rate much better; the next build, b159, draws nothing on the screen while the Darkness speaks and is now the one on the Desktop.
